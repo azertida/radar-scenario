@@ -42,14 +42,11 @@ HEADERS = {
     "Accept": "application/sparql-results+json",
 }
 
-# Types d'œuvres retenus (instance de…)
+# Types d'œuvres retenus : ces types et tous leurs sous-types
+# (sitcom, série comique, film noir, téléfilm…). Les épisodes n'en font pas partie.
 TYPES = {
     "Q11424": "film",
-    "Q506240": "téléfilm",
     "Q5398426": "série",
-    "Q1259759": "mini-série",
-    "Q24862": "court métrage",
-    "Q202866": "film d'animation",
 }
 
 MOTS_METIER = ("scénar", "dialog", "screenwriter", "writer", "réalisat", "cinéaste",
@@ -96,7 +93,7 @@ WHERE {
   { ?oeuvre wdt:P58 wd:%(qid)s . BIND("scénario" AS ?role) }
   UNION
   { ?oeuvre wdt:P170 wd:%(qid)s . BIND("création" AS ?role) }
-  ?oeuvre wdt:P31 ?type .
+  ?oeuvre wdt:P31/wdt:P279* ?type .
   VALUES ?type { %(types)s }
   OPTIONAL { ?oeuvre rdfs:label ?fr . FILTER(LANG(?fr) = "fr") }
   OPTIONAL { ?oeuvre rdfs:label ?en . FILTER(LANG(?en) = "en") }
@@ -116,8 +113,11 @@ def filmographie(qid):
     for b in data["results"]["bindings"]:
         v = lambda k: b.get(k, {}).get("value")
         oid = v("oeuvre").rsplit("/", 1)[-1]
-        o = oeuvres.setdefault(oid, {"wikidata": oid, "type": TYPES.get(v("type").rsplit("/", 1)[-1], "film"),
+        genre = TYPES.get(v("type").rsplit("/", 1)[-1], "film")
+        o = oeuvres.setdefault(oid, {"wikidata": oid, "type": genre,
                                      "roles": set(), "titres": [], "annee": None})
+        if genre == "série":  # une œuvre classée à la fois film et série : on la traite en série
+            o["type"] = "série"
         o["roles"].add(v("role"))
         for t in [v("fr"), v("orig"), v("en")] + (v("alts") or "").split("|"):
             if t and t not in o["titres"]:

@@ -56,7 +56,7 @@ CHANNEL_NAMES = {
 }
 
 ARTICLES = ("le ", "la ", "les ", "l ", "un ", "une ", "the ", "a ", "an ")
-SERIES = ("série", "mini-série")
+SERIES = ("série",)
 TITRE_MINI = 4  # un titre normalisé plus court est trop ambigu (« Ça », « Up »…)
 
 
