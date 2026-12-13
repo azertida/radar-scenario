@@ -61,7 +61,7 @@ MOTS_METIER = ("scénar", "dialog", "screenwriter", "writer", "réalisat", "cin�
 
 def api(params, tentatives=4):
     """Appel à l'API Wikidata, en respectant le délai demandé en cas de 429."""
-    params = dict(params, format="json", maxlag="5")
+    params = dict(params, format="json")
     url = f"{API}?{urllib.parse.urlencode(params)}"
     erreur = None
     for essai in range(1, tentatives + 1):
