@@ -1,0 +1,9 @@
+{
+  "type": "scenaristes",
+  "description": "Scénaristes, dialoguistes et créateurs de séries dont je veux ne pas rater les œuvres à la TV",
+  "auteurs": [
+    { "nom": "Billy Wilder", "wikidata": "Q51547" },
+    { "nom": "Phoebe Waller-Bridge", "wikidata": "Q16224046" },
+    { "nom": "Michel Audiard" }
+  ]
+}

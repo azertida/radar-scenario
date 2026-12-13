@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<channels>
+  <!-- Chaînes francophones France -->
+  <channel site="pickx.be" lang="fr" xmltv_id="TF1.fr@HD" ntv_id="1005" site_id="UID50190">TF1</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="France2.fr@HD" ntv_id="1006" site_id="UID50211">France 2</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="France3.fr@HD" ntv_id="1007" site_id="UID0308">France 3</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="France4.fr@HD" ntv_id="1018" site_id="UID0309">France 4</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="France5.fr@HD" ntv_id="1019" site_id="UID0310">France 5</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="arte.fr@HD" ntv_id="1020" site_id="UID0239">Arte</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="TV5MondeFranceBelgiumSwitzerlandMonaco.fr@HD" ntv_id="1021" site_id="UID2065">TV5 Monde</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Action.fr@HD" ntv_id="1045" site_id="UID2055">Action</channel>
+  
+  <!-- Chaînes francophones Belgique -->
+  <channel site="pickx.be" lang="fr" xmltv_id="LaUne.be@HD" ntv_id="1000" site_id="UID50323">La Une</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="LaTrois.be@HD" ntv_id="1008" site_id="UID50334">La Trois</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Tipik.be@HD" ntv_id="1001" site_id="UID0047">Tipik</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="RTLTVI.be@HD" ntv_id="1002" site_id="UID0102">RTL TVI</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="AB3.be@HD">AB3</channel>
+  
+  <!-- Chaînes flamandes (Belgique néerlandophone) -->
+  <channel site="pickx.be" lang="nl" xmltv_id="VRT1.be@HD" ntv_id="1144" site_id="UID50208">VRT 1</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="VRTCanvas.be@HD" ntv_id="1145" site_id="UID50306">VRT Canvas</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="VTM.be@HD" ntv_id="1146" site_id="UID50297">VTM</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="VTM2.be@HD" ntv_id="1149" site_id="UID0039">VTM 2</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="VTM3.be@HD">VTM 3</channel>
+  <channel site="pickx.be" lang="nl" xmltv_id="VTM4.be@HD">VTM 4</channel>
+  
+  <!-- Chaînes britanniques -->
+  <channel site="pickx.be" lang="en" xmltv_id="BBCOne.uk@HD" ntv_id="1164" site_id="UID2355">BBC One</channel>
+  <channel site="pickx.be" lang="en" xmltv_id="BBCTwo.uk@HD" ntv_id="1165" site_id="UID2356">BBC Two</channel>
+  
+  <!-- Chaînes italiennes -->
+  <channel site="pickx.be" lang="fr" xmltv_id="Rai1.it@HD" ntv_id="1136" site_id="UID2371">RAI Uno</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Rai2.it@HD" ntv_id="1137" site_id="UID2372">RAI Due</channel>
+  <channel site="pickx.be" lang="fr" xmltv_id="Rai3.it@HD" ntv_id="1138" site_id="UID2373">RAI Tre</channel>
+  
+  <!-- Chaîne espagnole -->
+  <channel site="pickx.be" lang="fr" xmltv_id="TVEInternacionalEuropeAsia.es@HD" ntv_id="1134" site_id="UID2483">TVE International</channel>
+</channels>
