@@ -1,0 +1,2137 @@
+{
+  "generated_at": "2026-12-13T14:14:12.239237+00:00",
+  "source": "Wikidata",
+  "auteurs": [
+    {
+      "nom": "Billy Wilder",
+      "wikidata": "Q51547",
+      "oeuvres": [
+        {
+          "wikidata": "Q3226359",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Reporteur diabolique",
+            "Der Teufelsreporter",
+            "The Daredevil Reporter",
+            "Daredevil Reporter",
+            "Le Reporter diabolique",
+            "Reporteur diabolique"
+          ],
+          "annee": 1929
+        },
+        {
+          "wikidata": "Q14952560",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Ein Burschenlied aus Heidelberg",
+            "A Student's Song of Heidelberg",
+            "Student's Song of Heidelberg"
+          ],
+          "annee": 1930
+        },
+        {
+          "wikidata": "Q315896",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Hommes le dimanche",
+            "Menschen am Sonntag",
+            "People on Sunday",
+            "Hommes le dimanche"
+          ],
+          "annee": 1930
+        },
+        {
+          "wikidata": "Q3023515",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Der falsche Ehemann",
+            "The Wrong Husband",
+            "Wrong Husband"
+          ],
+          "annee": 1931
+        },
+        {
+          "wikidata": "Q822599",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "L'Homme qui cherche son assassin",
+            "Der Mann, der seinen Mörder sucht",
+            "The Man in Search of His Murderer",
+            "Man in Search of His Murderer",
+            "Homme qui cherche son assassin"
+          ],
+          "annee": 1931
+        },
+        {
+          "wikidata": "Q3403458",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Princesse, à vos ordres",
+            "Ihre Hoheit befiehlt",
+            "Her Grace Commands",
+            "Princesse, à vos ordres !"
+          ],
+          "annee": 1931
+        },
+        {
+          "wikidata": "Q64768153",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Princesse, à vos ordres!",
+            "Princess, At Your Orders!"
+          ],
+          "annee": 1931
+        },
+        {
+          "wikidata": "Q25598",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Émile et les Détectives",
+            "Emil und die Detektive",
+            "Emil and the Detectives"
+          ],
+          "annee": 1931
+        },
+        {
+          "wikidata": "Q3016691",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Das Blaue vom Himmel",
+            "The Blue of Heaven",
+            "Blue of Heaven",
+            "The Blue From the Sky"
+          ],
+          "annee": 1932
+        },
+        {
+          "wikidata": "Q1305406",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Ein blonder Traum",
+            "A Blonde Dream",
+            "Blonde Dream"
+          ],
+          "annee": 1932
+        },
+        {
+          "wikidata": "Q13423832",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Vainqueur",
+            "Der Sieger",
+            "The Victor",
+            "The Winner",
+            "Victor",
+            "Vainqueur"
+          ],
+          "annee": 1932
+        },
+        {
+          "wikidata": "Q1314270",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Scampolo, ein Kind der Straße",
+            "Scampolo",
+            "Scampolo, ein Kind der Strasse"
+          ],
+          "annee": 1932
+        },
+        {
+          "wikidata": "Q3549008",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Un rêve blond",
+            "Happy Ever After",
+            "rêve blond"
+          ],
+          "annee": 1932
+        },
+        {
+          "wikidata": "Q3549666",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Une nuit à Vienne",
+            "Es war einmal ein Walzer",
+            "Once There Was a Waltz",
+            "Es war einmal ein Waltzer",
+            "nuit à Vienne"
+          ],
+          "annee": 1932
+        },
+        {
+          "wikidata": "Q2687809",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Adorable"
+          ],
+          "annee": 1933
+        },
+        {
+          "wikidata": "Q2943595",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Ce que femme rêve",
+            "Was Frauen träumen",
+            "What Women Dream"
+          ],
+          "annee": 1933
+        },
+        {
+          "wikidata": "Q3275400",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Madame ne veut pas d'enfants",
+            "No Children Wanted"
+          ],
+          "annee": 1933
+        },
+        {
+          "wikidata": "Q1736777",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Mauvaise Graine",
+            "Bad Seed"
+          ],
+          "annee": 1934
+        },
+        {
+          "wikidata": "Q2687998",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Music in the Air",
+            "Musique dans l'air"
+          ],
+          "annee": 1934
+        },
+        {
+          "wikidata": "Q2592150",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Rivaux",
+            "Under Pressure"
+          ],
+          "annee": 1935
+        },
+        {
+          "wikidata": "Q3521666",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "The Lottery Lover",
+            "Lottery Lover"
+          ],
+          "annee": 1935
+        },
+        {
+          "wikidata": "Q1306575",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Une princesse à bord",
+            "The Princess Comes Across",
+            "Princess Comes Across",
+            "princesse à bord"
+          ],
+          "annee": 1936
+        },
+        {
+          "wikidata": "Q2948644",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Champagne valse",
+            "Champagne Waltz"
+          ],
+          "annee": 1937
+        },
+        {
+          "wikidata": "Q1161636",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Cet âge ingrat",
+            "That Certain Age"
+          ],
+          "annee": 1938
+        },
+        {
+          "wikidata": "Q882394",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "La Huitième Femme de Barbe-Bleue",
+            "Bluebeard's Eighth Wife",
+            "Huitième Femme de Barbe-Bleue",
+            "La Huitieme Femme de Barbe-Bleue",
+            "La huitième femme de barbe-bleue",
+            "La huitième femme de Barbe-bleue",
+            "La Huitième Femme de Barbe-bleue",
+            "La Huitième Femme De Barbe-Bleue"
+          ],
+          "annee": 1938
+        },
+        {
+          "wikidata": "Q1840729",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "La Baronne de minuit",
+            "Midnight",
+            "Baronne de minuit"
+          ],
+          "annee": 1939
+        },
+        {
+          "wikidata": "Q589894",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Ninotchka"
+          ],
+          "annee": 1939
+        },
+        {
+          "wikidata": "Q1390900",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Éveille-toi mon amour",
+            "Arise, My Love"
+          ],
+          "annee": 1940
+        },
+        {
+          "wikidata": "Q391452",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Boule de feu",
+            "Ball of Fire"
+          ],
+          "annee": 1941
+        },
+        {
+          "wikidata": "Q1171247",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Par la porte d'or",
+            "Hold Back the Dawn",
+            "Par la porte d’or"
+          ],
+          "annee": 1941
+        },
+        {
+          "wikidata": "Q1195357",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Uniformes et Jupons courts",
+            "The Major and the Minor",
+            "Major and the Minor"
+          ],
+          "annee": 1942
+        },
+        {
+          "wikidata": "Q743795",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Cinq Secrets du désert",
+            "Five Graves to Cairo",
+            "Cinq Secrets du désert"
+          ],
+          "annee": 1943
+        },
+        {
+          "wikidata": "Q478209",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Assurance sur la mort",
+            "Double Indemnity"
+          ],
+          "annee": 1944
+        },
+        {
+          "wikidata": "Q237134",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Poison",
+            "The Lost Weekend",
+            "Poison",
+            "Lost Weekend"
+          ],
+          "annee": 1945
+        },
+        {
+          "wikidata": "Q1656298",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "La Valse de l'empereur",
+            "The Emperor Waltz",
+            "Emperor Waltz",
+            "Valse de l'empereur"
+          ],
+          "annee": 1948
+        },
+        {
+          "wikidata": "Q2258019",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Si bémol et Fa dièse",
+            "A Song Is Born",
+            "Song Is Born",
+            "Si bemol et fa diese"
+          ],
+          "annee": 1948
+        },
+        {
+          "wikidata": "Q193570",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Boulevard du crépuscule",
+            "Sunset Boulevard"
+          ],
+          "annee": 1950
+        },
+        {
+          "wikidata": "Q1545826",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Gouffre aux chimères",
+            "Ace in the Hole",
+            "The Big Carnival",
+            "The Human Interest Story",
+            "Gouffre aux chimères",
+            "Le Gouffre aux chimeres"
+          ],
+          "annee": 1951
+        },
+        {
+          "wikidata": "Q152493",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Sabrina"
+          ],
+          "annee": 1954
+        },
+        {
+          "wikidata": "Q1337063",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Émile et les Détectives",
+            "Emil und die Detektive",
+            "Emil and the Detectives"
+          ],
+          "annee": 1954
+        },
+        {
+          "wikidata": "Q290679",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Sept ans de réflexion",
+            "The Seven Year Itch",
+            "Seven Year Itch"
+          ],
+          "annee": 1955
+        },
+        {
+          "wikidata": "Q630855",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Ariane",
+            "Love in the Afternoon"
+          ],
+          "annee": 1957
+        },
+        {
+          "wikidata": "Q1676240",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "L'Odyssée de Charles Lindbergh",
+            "The Spirit of St. Louis",
+            "Spirit of St. Louis",
+            "Odyssée de Charles Lindbergh"
+          ],
+          "annee": 1957
+        },
+        {
+          "wikidata": "Q196977",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Témoin à charge",
+            "Witness for the Prosecution"
+          ],
+          "annee": 1957
+        },
+        {
+          "wikidata": "Q190086",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Certains l'aiment chaud",
+            "Some Like It Hot",
+            "Certains l’aiment chaud"
+          ],
+          "annee": 1959
+        },
+        {
+          "wikidata": "Q464933",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "L'Inconnu de Las Vegas",
+            "Ocean's 11",
+            "Ocean's Eleven",
+            "Inconnu de Las Vegas",
+            "Onze hommes à minuit"
+          ],
+          "annee": 1960
+        },
+        {
+          "wikidata": "Q270510",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "La Garçonnière",
+            "The Apartment",
+            "Apartment",
+            "Garçonnière",
+            "La Garconniere",
+            "Ungkarlslyan"
+          ],
+          "annee": 1960
+        },
+        {
+          "wikidata": "Q1283810",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Un, deux, trois",
+            "One, Two, Three"
+          ],
+          "annee": 1961
+        },
+        {
+          "wikidata": "Q387370",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Irma la Douce"
+          ],
+          "annee": 1963
+        },
+        {
+          "wikidata": "Q1753868",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Embrasse-moi, idiot",
+            "Kiss Me, Stupid"
+          ],
+          "annee": 1964
+        },
+        {
+          "wikidata": "Q1572700",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "La Grande Combine",
+            "The Fortune Cookie",
+            "Fortune Cookie",
+            "Grande Combine"
+          ],
+          "annee": 1966
+        },
+        {
+          "wikidata": "Q604180",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "La Vie privée de Sherlock Holmes",
+            "The Private Life of Sherlock Holmes",
+            "Private Life of Sherlock Holmes",
+            "Vie privée de Sherlock Holmes"
+          ],
+          "annee": 1970
+        },
+        {
+          "wikidata": "Q790207",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Avanti!"
+          ],
+          "annee": 1972
+        },
+        {
+          "wikidata": "Q645456",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Spéciale Première",
+            "The Front Page",
+            "Front Page",
+            "Spécial Première"
+          ],
+          "annee": 1974
+        },
+        {
+          "wikidata": "Q656910",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Fedora"
+          ],
+          "annee": 1978
+        },
+        {
+          "wikidata": "Q1754858",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Victor la gaffe",
+            "Buddy Buddy",
+            "Victor lagaffe"
+          ],
+          "annee": 1981
+        },
+        {
+          "wikidata": "Q900708",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Sabrina"
+          ],
+          "annee": 1995
+        }
+      ]
+    },
+    {
+      "nom": "Phoebe Waller-Bridge",
+      "wikidata": "Q16224046",
+      "oeuvres": []
+    },
+    {
+      "nom": "Michel Audiard",
+      "wikidata": "Q7122",
+      "oeuvres": [
+        {
+          "wikidata": "Q3316874",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Mission à Tanger",
+            "Mission in Tangier",
+            "Mission a Tanger",
+            "Mission à tanger",
+            "Mission À Tanger"
+          ],
+          "annee": 1949
+        },
+        {
+          "wikidata": "Q3332757",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Méfiez-vous des blondes",
+            "Beware of Blondes",
+            "Mefiez-vous des blondes",
+            "Méfiez-Vous Des Blondes"
+          ],
+          "annee": 1950
+        },
+        {
+          "wikidata": "Q3098437",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Garou-Garou, le passe-muraille",
+            "Mr. Peek-a-Boo"
+          ],
+          "annee": 1951
+        },
+        {
+          "wikidata": "Q3210521",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "La Marche",
+            "Marche"
+          ],
+          "annee": 1951
+        },
+        {
+          "wikidata": "Q3273517",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Ma femme est formidable",
+            "My Wife Is Formidable",
+            "Ma Femme Est Formidable"
+          ],
+          "annee": 1951
+        },
+        {
+          "wikidata": "Q3549547",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Une histoire d'amour",
+            "histoire d'amour"
+          ],
+          "annee": 1951
+        },
+        {
+          "wikidata": "Q3555187",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Vedettes sans maquillage"
+          ],
+          "annee": 1951
+        },
+        {
+          "wikidata": "Q2824974",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Adorables Créatures",
+            "Adorables créatures",
+            "Adorable Creatures",
+            "Adorables creatures",
+            "Adorables Creatures"
+          ],
+          "annee": 1952
+        },
+        {
+          "wikidata": "Q3051376",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Elle et moi",
+            "Elle Et Moi"
+          ],
+          "annee": 1952
+        },
+        {
+          "wikidata": "Q3203644",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "L'Homme de ma vie",
+            "L'uomo della mia vita",
+            "Homme de ma vie"
+          ],
+          "annee": 1952
+        },
+        {
+          "wikidata": "Q3222482",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Duel à travers les âges",
+            "Duel à travers les âges"
+          ],
+          "annee": 1952
+        },
+        {
+          "wikidata": "Q2153741",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Dents longues",
+            "The Long Teeth",
+            "Long Teeth",
+            "Dents longues"
+          ],
+          "annee": 1952
+        },
+        {
+          "wikidata": "Q3297504",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Massacre en dentelles",
+            "Massacre in Lace"
+          ],
+          "annee": 1952
+        },
+        {
+          "wikidata": "Q3203132",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "L'Ennemi public numéro un",
+            "The Most Wanted Man",
+            "Most Wanted Man",
+            "Ennemi public numéro un",
+            "L'Ennemi public numero un",
+            "L'ennemi public numéro un",
+            "L'Ennemi Public Numéro Un"
+          ],
+          "annee": 1953
+        },
+        {
+          "wikidata": "Q682148",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Trois Mousquetaires",
+            "The Three Musketeers",
+            "Three Musketeers",
+            "Trois Mousquetaires"
+          ],
+          "annee": 1953
+        },
+        {
+          "wikidata": "Q3024730",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Destinées",
+            "Destinees"
+          ],
+          "annee": 1954
+        },
+        {
+          "wikidata": "Q3546394",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Gaîtés de l'escadron",
+            "Allegro squadrone",
+            "gaietés de l'escadron"
+          ],
+          "annee": 1954
+        },
+        {
+          "wikidata": "Q3412727",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Quai des blondes",
+            "Quay of Blondes"
+          ],
+          "annee": 1954
+        },
+        {
+          "wikidata": "Q6691844",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Sang et Lumières",
+            "Love in a Hot Climate",
+            "Sang et Lumieres"
+          ],
+          "annee": 1954
+        },
+        {
+          "wikidata": "Q3098682",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Gas-oil",
+            "Gas-Oil",
+            "Hi-Jack Highway"
+          ],
+          "annee": 1955
+        },
+        {
+          "wikidata": "Q761546",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Sang à la tête",
+            "Blood to the Head",
+            "Sang à la tête"
+          ],
+          "annee": 1956
+        },
+        {
+          "wikidata": "Q3190240",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Jusqu'au dernier",
+            "Until the Last One",
+            "Jusqu'au Dernier"
+          ],
+          "annee": 1957
+        },
+        {
+          "wikidata": "Q3228527",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le rouge est mis",
+            "Speaking of Murder",
+            "rouge est mis"
+          ],
+          "annee": 1957
+        },
+        {
+          "wikidata": "Q3324490",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Mort en fraude",
+            "Fugitive in Saigon"
+          ],
+          "annee": 1957
+        },
+        {
+          "wikidata": "Q3428160",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Retour de manivelle",
+            "There's Always a Price Tag"
+          ],
+          "annee": 1957
+        },
+        {
+          "wikidata": "Q3222592",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Désordre et la Nuit",
+            "Le désordre et la nuit",
+            "Desordre et la nuit",
+            "Désordre et la nuit",
+            "Le desordre et la nuit",
+            "Désordre et la Nuit"
+          ],
+          "annee": 1958
+        },
+        {
+          "wikidata": "Q3233029",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Grandes Familles",
+            "The Possessors",
+            "Possessors",
+            "Grandes Familles"
+          ],
+          "annee": 1958
+        },
+        {
+          "wikidata": "Q2394581",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Misérables",
+            "Les Miserables",
+            "Miserables",
+            "Misérables"
+          ],
+          "annee": 1958
+        },
+        {
+          "wikidata": "Q559310",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Maigret tend un piège",
+            "Maigret Sets a Trap",
+            "Maigret tend un piege",
+            "Maigret Lays a Trap"
+          ],
+          "annee": 1958
+        },
+        {
+          "wikidata": "Q3540009",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Trois Jours à vivre",
+            "Trois jours à vivre",
+            "Three Days to Live",
+            "Trois Jours a vivre"
+          ],
+          "annee": 1958
+        },
+        {
+          "wikidata": "Q2860192",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Archimède le clochard",
+            "Archimede le clochard",
+            "Archimède, le clochard (The Magnificent Tramp)",
+            "Archimède Le Clochard",
+            "Archimède, le clochard"
+          ],
+          "annee": 1959
+        },
+        {
+          "wikidata": "Q2403656",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Babette s'en va-t-en guerre",
+            "Babette Goes to War",
+            "Babette s'en va en guerre",
+            "Babette s'en va t'en guerre"
+          ],
+          "annee": 1959
+        },
+        {
+          "wikidata": "Q3236221",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Yeux de l'amour",
+            "Eyes of Love",
+            "Les yeux de l'amour",
+            "Les Yeux De L'amour",
+            "Yeux de l'amour"
+          ],
+          "annee": 1959
+        },
+        {
+          "wikidata": "Q3278101",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Maigret et l'Affaire Saint-Fiacre",
+            "Maigret and the St. Fiacre Case"
+          ],
+          "annee": 1959
+        },
+        {
+          "wikidata": "Q3411617",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Péché de jeunesse",
+            "Sins of Youth"
+          ],
+          "annee": 1959
+        },
+        {
+          "wikidata": "Q3452097",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Rue des prairies",
+            "rue des prairies"
+          ],
+          "annee": 1959
+        },
+        {
+          "wikidata": "Q3220315",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Baron de l'écluse",
+            "Baron de l'écluse"
+          ],
+          "annee": 1960
+        },
+        {
+          "wikidata": "Q3236075",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Vieux de la vieille",
+            "The Old Guard",
+            "Old Guard",
+            "Vieux de la vieille"
+          ],
+          "annee": 1960
+        },
+        {
+          "wikidata": "Q464891",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Un taxi pour Tobrouk",
+            "Taxi for Tobruk",
+            "taxi pour Tobrouk"
+          ],
+          "annee": 1960
+        },
+        {
+          "wikidata": "Q3226054",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Président",
+            "The President",
+            "President",
+            "Président",
+            "Le President"
+          ],
+          "annee": 1961
+        },
+        {
+          "wikidata": "Q3228386",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le cave se rebiffe",
+            "The Counterfeiters of Paris",
+            "Counterfeiters of Paris",
+            "cave se rebiffe",
+            "Le Cave se rebiffe",
+            "Le Cave Se Rebiffe"
+          ],
+          "annee": 1961
+        },
+        {
+          "wikidata": "Q3236383",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les lions sont lâchés",
+            "Les Lions sont lâchés",
+            "Les Lions sont laches",
+            "Lions sont laches",
+            "Lions sont lâchés",
+            "Les lions sont laches",
+            "Les lions sont lachés",
+            "Les Lions Sont Lâchés",
+            "lions sont lâchés"
+          ],
+          "annee": 1961
+        },
+        {
+          "wikidata": "Q3220348",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Bateau d'Émile",
+            "Emile's Boat",
+            "Bateau d'Émile",
+            "Le homard flambé",
+            "Le Homard flambé"
+          ],
+          "annee": 1962
+        },
+        {
+          "wikidata": "Q1962025",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Diable et les Dix Commandements",
+            "Diable et les Dix Commandements",
+            "The Devil and the Ten Commandments"
+          ],
+          "annee": 1962
+        },
+        {
+          "wikidata": "Q768133",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Gentleman d'Epsom",
+            "The Gentleman from Epsom",
+            "Gentleman d'Epsom"
+          ],
+          "annee": 1962
+        },
+        {
+          "wikidata": "Q1592060",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Un singe en hiver",
+            "A Monkey in Winter",
+            "Singe en hiver"
+          ],
+          "annee": 1962
+        },
+        {
+          "wikidata": "Q3228295",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Voyage à Biarritz",
+            "The Trip to Biarritz",
+            "Le Voyage a Biarritz",
+            "Trip to Biarritz",
+            "Le voyage à Biarritz"
+          ],
+          "annee": 1963
+        },
+        {
+          "wikidata": "Q3235769",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Tontons flingueurs",
+            "Monsieur Gangster",
+            "Crooks in Clover",
+            "Les tontons flingueurs",
+            "Les Tontons Flingueurs",
+            "Tontons flingueurs"
+          ],
+          "annee": 1963
+        },
+        {
+          "wikidata": "Q2473093",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Mélodie en sous-sol",
+            "Any Number Can Win",
+            "Melodie en sous-sol"
+          ],
+          "annee": 1963
+        },
+        {
+          "wikidata": "Q164770",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Cent Mille Dollars au soleil",
+            "Cent mille dollars au soleil",
+            "Greed in the Sun"
+          ],
+          "annee": 1964
+        },
+        {
+          "wikidata": "Q1979969",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Des pissenlits par la racine",
+            "Salad by the Roots",
+            "Dandelions by the Roots",
+            "pissenlits par la racine"
+          ],
+          "annee": 1964
+        },
+        {
+          "wikidata": "Q493892",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "La Chasse à l'homme",
+            "Male Hunt",
+            "Chasse à l'homme",
+            "La Chasse a l'homme"
+          ],
+          "annee": 1964
+        },
+        {
+          "wikidata": "Q475089",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Barbouzes",
+            "The Great Spy Chase",
+            "Barbouzes",
+            "Great Spy Chase"
+          ],
+          "annee": 1964
+        },
+        {
+          "wikidata": "Q3549524",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Une foule enfin réunie",
+            "foule enfin réunie",
+            "Une foule enfin reunie"
+          ],
+          "annee": 1964
+        },
+        {
+          "wikidata": "Q1982436",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Une souris chez les hommes",
+            "Souris chez les hommes",
+            "souris chez les hommes",
+            "Un Drôle de caid",
+            "Un drôle de caïd",
+            "Une souris chez les hommes / Un drôle de caïd"
+          ],
+          "annee": 1964
+        },
+        {
+          "wikidata": "Q3202325",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "L'Arme à gauche",
+            "The Dictator's Guns",
+            "Dictator's Guns",
+            "Arme à gauche",
+            "L'Arme a gauche",
+            "L'arme à gauche",
+            "L'Arme À Gauche"
+          ],
+          "annee": 1965
+        },
+        {
+          "wikidata": "Q3211008",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "La Métamorphose des cloportes",
+            "La Metamorphose des cloportes",
+            "Metamorphose des cloportes",
+            "Métamorphose des cloportes",
+            "Sursis pour un truand"
+          ],
+          "annee": 1965
+        },
+        {
+          "wikidata": "Q1980797",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Bons Vivants",
+            "How to Keep the Red Lamp Burning",
+            "Bons Vivants",
+            "Les Bons Vivants / Un grand seigneur",
+            "Un Grand Seigneur"
+          ],
+          "annee": 1965
+        },
+        {
+          "wikidata": "Q3363050",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Par un beau matin d'été",
+            "Crime on a Summer Morning",
+            "Par un beau matin d'ete"
+          ],
+          "annee": 1965
+        },
+        {
+          "wikidata": "Q3412927",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Quand passent les faisans"
+          ],
+          "annee": 1965
+        },
+        {
+          "wikidata": "Q1350300",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Ne nous fâchons pas",
+            "Let’s Not Get Angry"
+          ],
+          "annee": 1966
+        },
+        {
+          "wikidata": "Q3469668",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Sale temps pour les mouches",
+            "Next Time I'll Kill You",
+            "Sale temps pour les mouches...",
+            "San antonio - Sale temps pour les mouches",
+            "San Antonio - Sale temps pour les mouches"
+          ],
+          "annee": 1966
+        },
+        {
+          "wikidata": "Q1988228",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Tendre Voyou",
+            "Tender Scoundrel",
+            "Tendre voyou"
+          ],
+          "annee": 1966
+        },
+        {
+          "wikidata": "Q3073572",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Fleur d'oseille",
+            "Anything for a Buck",
+            "Sorrel Flower",
+            "Fleur D'oseille"
+          ],
+          "annee": 1967
+        },
+        {
+          "wikidata": "Q3182856",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Johnny Banco"
+          ],
+          "annee": 1967
+        },
+        {
+          "wikidata": "Q3209559",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "La Grande Sauterelle",
+            "The Big Grasshopper",
+            "Femmina",
+            "Big Grasshopper",
+            "Grande Sauterelle",
+            "La Grande sauterelle"
+          ],
+          "annee": 1967
+        },
+        {
+          "wikidata": "Q3535855",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Toutes folles de lui",
+            "All Mad About Him"
+          ],
+          "annee": 1967
+        },
+        {
+          "wikidata": "Q3067512",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Faut pas prendre les enfants du bon Dieu pour des canards sauvages",
+            "Don't Take God's Children for Wild Geese",
+            "Faut pas prendre les enfants du bon dieu pour des canards sauvages",
+            "Faut pas prendre les enfants du Bon Dieu pour des canards sauvages",
+            "Faut Pas Prendre Les Enfants Du Bon Dieu Pour Des Canards Sauvages"
+          ],
+          "annee": 1968
+        },
+        {
+          "wikidata": "Q3211570",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "La Petite Vertu",
+            "A Little Virtuous",
+            "La petite vertu",
+            "La Petite vertu",
+            "Petite Vertu"
+          ],
+          "annee": 1968
+        },
+        {
+          "wikidata": "Q3225109",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Pacha",
+            "Pacha"
+          ],
+          "annee": 1968
+        },
+        {
+          "wikidata": "Q3492146",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Sous le signe du taureau",
+            "Under the Sign of the Bull"
+          ],
+          "annee": 1969
+        },
+        {
+          "wikidata": "Q3549817",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Une veuve en or",
+            "A Golden Widow",
+            "Une Veuve en or",
+            "veuve en or"
+          ],
+          "annee": 1969
+        },
+        {
+          "wikidata": "Q3051354",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Elle boit pas, elle fume pas, elle drague pas, mais… elle cause !",
+            "Elle boit pas, elle fume pas, elle drague pas, mais... elle cause !",
+            "Elle boit pas, elle fume pas, elle drague pas mais ... elle cause",
+            "Elle boit pas, elle fume pas, elle drague pas mais elle cause",
+            "Elle boit pas, elle fume pas, elle drague pas mais... elle cause !",
+            "Elle boit pas, elle fume pas, elle drague pas, mais... elle cause",
+            "Elle Boit Pas, Elle Fume Pas, Elle Drague Pas, Mais... Elle Cause !",
+            "Elle boit pas, elle fume pas, elle drague pas, mais... elle cause!"
+          ],
+          "annee": 1970
+        },
+        {
+          "wikidata": "Q3228432",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le drapeau noir flotte sur la marmite",
+            "The Black Flag Waves Over the Scow",
+            "drapeau noir flotte sur la marmite",
+            "Le Drapeau noir flotte sur la marmite",
+            "Le Drapeau Noir flotte sur la marmite",
+            "Le Drapeau Noir Flotte Sur La Marmite"
+          ],
+          "annee": 1971
+        },
+        {
+          "wikidata": "Q3051355",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Elle cause plus... elle flingue",
+            "Elle cause plus... Elle flingue",
+            "Elle cause plus, elle flingue",
+            "Elle Cause Plus... Elle Flingue"
+          ],
+          "annee": 1972
+        },
+        {
+          "wikidata": "Q4873817",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Baxter!"
+          ],
+          "annee": 1973
+        },
+        {
+          "wikidata": "Q2910339",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Bons baisers... à lundi",
+            "Kisses Till Monday",
+            "Bons baisers a lundi",
+            "Bons baisers à lundi",
+            "Bons Baisers À Lundi"
+          ],
+          "annee": 1974
+        },
+        {
+          "wikidata": "Q3347584",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "OK patron",
+            "OK Patron",
+            "O.K. Patron",
+            "O.K. patron",
+            "Ok patron"
+          ],
+          "annee": 1974
+        },
+        {
+          "wikidata": "Q3561463",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Vive la France"
+          ],
+          "annee": 1974
+        },
+        {
+          "wikidata": "Q1197754",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "L'Incorrigible",
+            "Incorrigible",
+            "L'incorrigible"
+          ],
+          "annee": 1975
+        },
+        {
+          "wikidata": "Q3221800",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Corps de mon ennemi",
+            "Le corps de mon ennemi",
+            "Le Corps De Mon Ennemi",
+            "Corps de mon ennemi",
+            "The Body of My Enemy"
+          ],
+          "annee": 1976
+        },
+        {
+          "wikidata": "Q1999270",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Grand Escogriffe",
+            "The Big Operator",
+            "Big Operator",
+            "Grand Escogriffe"
+          ],
+          "annee": 1976
+        },
+        {
+          "wikidata": "Q475286",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "L'Animal",
+            "Animal",
+            "Stuntwoman"
+          ],
+          "annee": 1977
+        },
+        {
+          "wikidata": "Q839294",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Mort d'un pourri",
+            "Death of a Corrupt Man",
+            "Twisted Detective"
+          ],
+          "annee": 1977
+        },
+        {
+          "wikidata": "Q3495258",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Tendre Poulet",
+            "Dear Detective",
+            "Dear Inspector"
+          ],
+          "annee": 1977
+        },
+        {
+          "wikidata": "Q604912",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Flic ou Voyou",
+            "Cop or Hood"
+          ],
+          "annee": 1979
+        },
+        {
+          "wikidata": "Q3220897",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Cavaleur",
+            "Practice Makes Perfect",
+            "Le cavaleur",
+            "Cavaleur"
+          ],
+          "annee": 1979
+        },
+        {
+          "wikidata": "Q3203157",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "L'Entourloupe",
+            "Entourloupe"
+          ],
+          "annee": 1980
+        },
+        {
+          "wikidata": "Q3221831",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Coucou",
+            "Il lupo e l'agnello",
+            "Coucou",
+            "Lupo e l'agnello"
+          ],
+          "annee": 1980
+        },
+        {
+          "wikidata": "Q937140",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Guignolo",
+            "Guignolo"
+          ],
+          "annee": 1980
+        },
+        {
+          "wikidata": "Q1962929",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "On a volé la cuisse de Jupiter",
+            "Jupiter's Thigh",
+            "On a vole la cuisse de Jupiter"
+          ],
+          "annee": 1980
+        },
+        {
+          "wikidata": "Q3388399",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Pile ou Face"
+          ],
+          "annee": 1980
+        },
+        {
+          "wikidata": "Q3058769",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Est-ce bien raisonnable ?",
+            "Est-ce bien raisonnable?",
+            "Est-Ce Bien Raisonnable ?"
+          ],
+          "annee": 1981
+        },
+        {
+          "wikidata": "Q115484",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Garde à vue",
+            "The Inquisitor",
+            "Garde a vue"
+          ],
+          "annee": 1981
+        },
+        {
+          "wikidata": "Q470806",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Professionnel",
+            "The Professional",
+            "Professionnel",
+            "Le professionnel",
+            "Malagawi"
+          ],
+          "annee": 1981
+        },
+        {
+          "wikidata": "Q453004",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Espion, lève-toi",
+            "Espion lève-toi"
+          ],
+          "annee": 1982
+        },
+        {
+          "wikidata": "Q1107196",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Marginal",
+            "Marginal"
+          ],
+          "annee": 1983
+        },
+        {
+          "wikidata": "Q657607",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Mortelle Randonnée",
+            "Deadly Circuit",
+            "Mortelle Randonnee"
+          ],
+          "annee": 1983
+        },
+        {
+          "wikidata": "Q1213093",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Morfalous",
+            "Morfalous"
+          ],
+          "annee": 1984
+        },
+        {
+          "wikidata": "Q1304755",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "La Cage aux folles 3",
+            "La Cage aux Folles 3: The Wedding",
+            "Cage aux Folles 3: The Wedding",
+            "Cage aux folles 3",
+            "La cage aux folles 3 - 'elles' se marient",
+            "La Cage aux folles 3 - 'Elles' se marient",
+            "La Cage Aux Folles 3 - 'Elles' Se Marient",
+            "La Cage aux folles 3 : Elles se marient",
+            "La Cage aux folles III"
+          ],
+          "annee": 1985
+        },
+        {
+          "wikidata": "Q3352260",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "On ne meurt que deux fois",
+            "On ne meurt que 2 fois"
+          ],
+          "annee": 1985
+        }
+      ]
+    }
+  ]
+}
