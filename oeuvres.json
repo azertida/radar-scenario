@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:23:04.834470+00:00",
+  "generated_at": "2026-12-13T14:28:14.226511+00:00",
   "source": "Wikidata",
   "auteurs": [
     {
@@ -16,9 +16,9 @@
             "Le Reporteur diabolique",
             "Der Teufelsreporter",
             "The Daredevil Reporter",
-            "Daredevil Reporter",
             "Le Reporter diabolique",
-            "Reporteur diabolique"
+            "Reporteur diabolique",
+            "Daredevil Reporter"
           ],
           "annee": 1929
         },
@@ -72,8 +72,8 @@
             "L'Homme qui cherche son assassin",
             "Der Mann, der seinen Mörder sucht",
             "The Man in Search of His Murderer",
-            "Man in Search of His Murderer",
-            "Homme qui cherche son assassin"
+            "Homme qui cherche son assassin",
+            "Man in Search of His Murderer"
           ],
           "annee": 1931
         },
@@ -153,9 +153,9 @@
             "Le Vainqueur",
             "Der Sieger",
             "The Victor",
-            "The Winner",
+            "Vainqueur",
             "Victor",
-            "Vainqueur"
+            "The Winner"
           ],
           "annee": 1932
         },
@@ -293,8 +293,8 @@
           "titres": [
             "Une princesse à bord",
             "The Princess Comes Across",
-            "Princess Comes Across",
-            "princesse à bord"
+            "princesse à bord",
+            "Princess Comes Across"
           ],
           "annee": 1936
         },
@@ -331,12 +331,12 @@
           "titres": [
             "La Huitième Femme de Barbe-Bleue",
             "Bluebeard's Eighth Wife",
-            "Huitième Femme de Barbe-Bleue",
-            "La Huitieme Femme de Barbe-Bleue",
             "La huitième femme de barbe-bleue",
+            "La Huitième Femme De Barbe-Bleue",
+            "La Huitieme Femme de Barbe-Bleue",
             "La huitième femme de Barbe-bleue",
             "La Huitième Femme de Barbe-bleue",
-            "La Huitième Femme De Barbe-Bleue"
+            "Huitième Femme de Barbe-Bleue"
           ],
           "annee": 1938
         },
@@ -462,8 +462,8 @@
           "titres": [
             "La Valse de l'empereur",
             "The Emperor Waltz",
-            "Emperor Waltz",
-            "Valse de l'empereur"
+            "Valse de l'empereur",
+            "Emperor Waltz"
           ],
           "annee": 1948
         },
@@ -476,8 +476,8 @@
           "titres": [
             "Si bémol et Fa dièse",
             "A Song Is Born",
-            "Song Is Born",
-            "Si bemol et fa diese"
+            "Si bemol et fa diese",
+            "Song Is Born"
           ],
           "annee": 1948
         },
@@ -502,10 +502,10 @@
           "titres": [
             "Le Gouffre aux chimères",
             "Ace in the Hole",
-            "The Big Carnival",
-            "The Human Interest Story",
+            "Le Gouffre aux chimeres",
             "Gouffre aux chimères",
-            "Le Gouffre aux chimeres"
+            "The Big Carnival",
+            "The Human Interest Story"
           ],
           "annee": 1951
         },
@@ -567,8 +567,8 @@
           "titres": [
             "L'Odyssée de Charles Lindbergh",
             "The Spirit of St. Louis",
-            "Spirit of St. Louis",
-            "Odyssée de Charles Lindbergh"
+            "Odyssée de Charles Lindbergh",
+            "Spirit of St. Louis"
           ],
           "annee": 1957
         },
@@ -606,9 +606,9 @@
           "titres": [
             "L'Inconnu de Las Vegas",
             "Ocean's 11",
-            "Ocean's Eleven",
+            "Onze hommes à minuit",
             "Inconnu de Las Vegas",
-            "Onze hommes à minuit"
+            "Ocean's Eleven"
           ],
           "annee": 1960
         },
@@ -621,10 +621,10 @@
           "titres": [
             "La Garçonnière",
             "The Apartment",
-            "Apartment",
-            "Garçonnière",
+            "Ungkarlslyan",
             "La Garconniere",
-            "Ungkarlslyan"
+            "Garçonnière",
+            "Apartment"
           ],
           "annee": 1960
         },
@@ -672,8 +672,8 @@
           "titres": [
             "La Grande Combine",
             "The Fortune Cookie",
-            "Fortune Cookie",
-            "Grande Combine"
+            "Grande Combine",
+            "Fortune Cookie"
           ],
           "annee": 1966
         },
@@ -686,8 +686,8 @@
           "titres": [
             "La Vie privée de Sherlock Holmes",
             "The Private Life of Sherlock Holmes",
-            "Private Life of Sherlock Holmes",
-            "Vie privée de Sherlock Holmes"
+            "Vie privée de Sherlock Holmes",
+            "Private Life of Sherlock Holmes"
           ],
           "annee": 1970
         },
@@ -711,8 +711,8 @@
           "titres": [
             "Spéciale Première",
             "The Front Page",
-            "Front Page",
-            "Spécial Première"
+            "Spécial Première",
+            "Front Page"
           ],
           "annee": 1974
         },
@@ -756,7 +756,56 @@
     {
       "nom": "Phoebe Waller-Bridge",
       "wikidata": "Q16224046",
-      "oeuvres": []
+      "oeuvres": [
+        {
+          "wikidata": "Q39049904",
+          "type": "série",
+          "roles": [
+            "création",
+            "scénario"
+          ],
+          "titres": [
+            "Killing Eve"
+          ],
+          "annee": 2018
+        },
+        {
+          "wikidata": "Q21534241",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Mourir peut attendre",
+            "No Time to Die"
+          ],
+          "annee": 2019
+        },
+        {
+          "wikidata": "Q16868648",
+          "type": "série",
+          "roles": [
+            "création",
+            "scénario"
+          ],
+          "titres": [
+            "Fleabag"
+          ],
+          "annee": null
+        },
+        {
+          "wikidata": "Q137320666",
+          "type": "série",
+          "roles": [
+            "création",
+            "scénario"
+          ],
+          "titres": [
+            "Tomb Raider"
+          ],
+          "annee": null
+        }
+      ]
     },
     {
       "nom": "Michel Audiard",
@@ -771,9 +820,9 @@
           "titres": [
             "Mission à Tanger",
             "Mission in Tangier",
-            "Mission a Tanger",
             "Mission à tanger",
-            "Mission À Tanger"
+            "Mission À Tanger",
+            "Mission a Tanger"
           ],
           "annee": 1949
         },
@@ -786,8 +835,8 @@
           "titres": [
             "Méfiez-vous des blondes",
             "Beware of Blondes",
-            "Mefiez-vous des blondes",
-            "Méfiez-Vous Des Blondes"
+            "Méfiez-Vous Des Blondes",
+            "Mefiez-vous des blondes"
           ],
           "annee": 1950
         },
@@ -860,9 +909,9 @@
           "titres": [
             "Adorables Créatures",
             "Adorables créatures",
-            "Adorable Creatures",
+            "Adorables Creatures",
             "Adorables creatures",
-            "Adorables Creatures"
+            "Adorable Creatures"
           ],
           "annee": 1952
         },
@@ -912,8 +961,8 @@
           "titres": [
             "Les Dents longues",
             "The Long Teeth",
-            "Long Teeth",
-            "Dents longues"
+            "Dents longues",
+            "Long Teeth"
           ],
           "annee": 1952
         },
@@ -938,11 +987,11 @@
           "titres": [
             "L'Ennemi public numéro un",
             "The Most Wanted Man",
-            "Most Wanted Man",
-            "Ennemi public numéro un",
-            "L'Ennemi public numero un",
             "L'ennemi public numéro un",
-            "L'Ennemi Public Numéro Un"
+            "L'Ennemi Public Numéro Un",
+            "L'Ennemi public numero un",
+            "Ennemi public numéro un",
+            "Most Wanted Man"
           ],
           "annee": 1953
         },
@@ -955,8 +1004,8 @@
           "titres": [
             "Les Trois Mousquetaires",
             "The Three Musketeers",
-            "Three Musketeers",
-            "Trois Mousquetaires"
+            "Trois Mousquetaires",
+            "Three Musketeers"
           ],
           "annee": 1953
         },
@@ -1095,10 +1144,10 @@
           "titres": [
             "Le Désordre et la Nuit",
             "Le désordre et la nuit",
-            "Desordre et la nuit",
+            "Désordre et la Nuit",
             "Désordre et la nuit",
             "Le desordre et la nuit",
-            "Désordre et la Nuit"
+            "Desordre et la nuit"
           ],
           "annee": 1958
         },
@@ -1111,8 +1160,8 @@
           "titres": [
             "Les Grandes Familles",
             "The Possessors",
-            "Possessors",
-            "Grandes Familles"
+            "Grandes Familles",
+            "Possessors"
           ],
           "annee": 1958
         },
@@ -1125,8 +1174,8 @@
           "titres": [
             "Les Misérables",
             "Les Miserables",
-            "Miserables",
-            "Misérables"
+            "Misérables",
+            "Miserables"
           ],
           "annee": 1958
         },
@@ -1166,10 +1215,10 @@
           ],
           "titres": [
             "Archimède le clochard",
-            "Archimede le clochard",
-            "Archimède, le clochard (The Magnificent Tramp)",
             "Archimède Le Clochard",
-            "Archimède, le clochard"
+            "Archimede le clochard",
+            "Archimède, le clochard",
+            "Archimède, le clochard (The Magnificent Tramp)"
           ],
           "annee": 1959
         },
@@ -1182,8 +1231,8 @@
           "titres": [
             "Babette s'en va-t-en guerre",
             "Babette Goes to War",
-            "Babette s'en va en guerre",
-            "Babette s'en va t'en guerre"
+            "Babette s'en va t'en guerre",
+            "Babette s'en va en guerre"
           ],
           "annee": 1959
         },
@@ -1259,8 +1308,8 @@
           "titres": [
             "Les Vieux de la vieille",
             "The Old Guard",
-            "Old Guard",
-            "Vieux de la vieille"
+            "Vieux de la vieille",
+            "Old Guard"
           ],
           "annee": 1960
         },
@@ -1286,8 +1335,8 @@
           "titres": [
             "Le Président",
             "The President",
-            "President",
             "Président",
+            "President",
             "Le President"
           ],
           "annee": 1961
@@ -1301,10 +1350,10 @@
           "titres": [
             "Le cave se rebiffe",
             "The Counterfeiters of Paris",
-            "Counterfeiters of Paris",
-            "cave se rebiffe",
+            "Le Cave Se Rebiffe",
             "Le Cave se rebiffe",
-            "Le Cave Se Rebiffe"
+            "cave se rebiffe",
+            "Counterfeiters of Paris"
           ],
           "annee": 1961
         },
@@ -1317,13 +1366,13 @@
           "titres": [
             "Les lions sont lâchés",
             "Les Lions sont lâchés",
-            "Les Lions sont laches",
-            "Lions sont laches",
-            "Lions sont lâchés",
+            "Les Lions Sont Lâchés",
             "Les lions sont laches",
             "Les lions sont lachés",
-            "Les Lions Sont Lâchés",
-            "lions sont lâchés"
+            "lions sont lâchés",
+            "Lions sont lâchés",
+            "Les Lions sont laches",
+            "Lions sont laches"
           ],
           "annee": 1961
         },
@@ -1335,10 +1384,10 @@
           ],
           "titres": [
             "Le Bateau d'Émile",
+            "Le Homard flambé",
             "Emile's Boat",
-            "Bateau d'Émile",
             "Le homard flambé",
-            "Le Homard flambé"
+            "Bateau d'Émile"
           ],
           "annee": 1962
         },
@@ -1376,8 +1425,8 @@
           ],
           "titres": [
             "Un singe en hiver",
-            "A Monkey in Winter",
-            "Singe en hiver"
+            "Singe en hiver",
+            "A Monkey in Winter"
           ],
           "annee": 1962
         },
@@ -1390,9 +1439,9 @@
           "titres": [
             "Le Voyage à Biarritz",
             "The Trip to Biarritz",
-            "Le Voyage a Biarritz",
+            "Le voyage à Biarritz",
             "Trip to Biarritz",
-            "Le voyage à Biarritz"
+            "Le Voyage a Biarritz"
           ],
           "annee": 1963
         },
@@ -1405,10 +1454,10 @@
           "titres": [
             "Les Tontons flingueurs",
             "Monsieur Gangster",
-            "Crooks in Clover",
-            "Les tontons flingueurs",
             "Les Tontons Flingueurs",
-            "Tontons flingueurs"
+            "Les tontons flingueurs",
+            "Tontons flingueurs",
+            "Crooks in Clover"
           ],
           "annee": 1963
         },
@@ -1447,8 +1496,8 @@
           "titres": [
             "Des pissenlits par la racine",
             "Salad by the Roots",
-            "Dandelions by the Roots",
-            "pissenlits par la racine"
+            "pissenlits par la racine",
+            "Dandelions by the Roots"
           ],
           "annee": 1964
         },
@@ -1461,8 +1510,8 @@
           "titres": [
             "La Chasse à l'homme",
             "Male Hunt",
-            "Chasse à l'homme",
-            "La Chasse a l'homme"
+            "La Chasse a l'homme",
+            "Chasse à l'homme"
           ],
           "annee": 1964
         },
@@ -1488,8 +1537,8 @@
           ],
           "titres": [
             "Une foule enfin réunie",
-            "foule enfin réunie",
-            "Une foule enfin reunie"
+            "Une foule enfin reunie",
+            "foule enfin réunie"
           ],
           "annee": 1964
         },
@@ -1501,11 +1550,11 @@
           ],
           "titres": [
             "Une souris chez les hommes",
-            "Souris chez les hommes",
-            "souris chez les hommes",
+            "Une souris chez les hommes / Un drôle de caïd",
             "Un Drôle de caid",
             "Un drôle de caïd",
-            "Une souris chez les hommes / Un drôle de caïd"
+            "souris chez les hommes",
+            "Souris chez les hommes"
           ],
           "annee": 1964
         },
@@ -1518,11 +1567,11 @@
           "titres": [
             "L'Arme à gauche",
             "The Dictator's Guns",
-            "Dictator's Guns",
-            "Arme à gauche",
-            "L'Arme a gauche",
             "L'arme à gauche",
-            "L'Arme À Gauche"
+            "L'Arme À Gauche",
+            "L'Arme a gauche",
+            "Arme à gauche",
+            "Dictator's Guns"
           ],
           "annee": 1965
         },
@@ -1534,10 +1583,10 @@
           ],
           "titres": [
             "La Métamorphose des cloportes",
-            "La Metamorphose des cloportes",
-            "Metamorphose des cloportes",
+            "Sursis pour un truand",
             "Métamorphose des cloportes",
-            "Sursis pour un truand"
+            "La Metamorphose des cloportes",
+            "Metamorphose des cloportes"
           ],
           "annee": 1965
         },
@@ -1550,9 +1599,9 @@
           "titres": [
             "Les Bons Vivants",
             "How to Keep the Red Lamp Burning",
-            "Bons Vivants",
             "Les Bons Vivants / Un grand seigneur",
-            "Un Grand Seigneur"
+            "Un Grand Seigneur",
+            "Bons Vivants"
           ],
           "annee": 1965
         },
@@ -1601,9 +1650,9 @@
           "titres": [
             "Sale temps pour les mouches",
             "Next Time I'll Kill You",
-            "Sale temps pour les mouches...",
             "San antonio - Sale temps pour les mouches",
-            "San Antonio - Sale temps pour les mouches"
+            "San Antonio - Sale temps pour les mouches",
+            "Sale temps pour les mouches..."
           ],
           "annee": 1966
         },
@@ -1629,8 +1678,8 @@
           "titres": [
             "Fleur d'oseille",
             "Anything for a Buck",
-            "Sorrel Flower",
-            "Fleur D'oseille"
+            "Fleur D'oseille",
+            "Sorrel Flower"
           ],
           "annee": 1967
         },
@@ -1654,10 +1703,10 @@
           "titres": [
             "La Grande Sauterelle",
             "The Big Grasshopper",
-            "Femmina",
-            "Big Grasshopper",
+            "La Grande sauterelle",
             "Grande Sauterelle",
-            "La Grande sauterelle"
+            "Big Grasshopper",
+            "Femmina"
           ],
           "annee": 1967
         },
@@ -1682,9 +1731,9 @@
           "titres": [
             "Faut pas prendre les enfants du bon Dieu pour des canards sauvages",
             "Don't Take God's Children for Wild Geese",
-            "Faut pas prendre les enfants du bon dieu pour des canards sauvages",
             "Faut pas prendre les enfants du Bon Dieu pour des canards sauvages",
-            "Faut Pas Prendre Les Enfants Du Bon Dieu Pour Des Canards Sauvages"
+            "Faut Pas Prendre Les Enfants Du Bon Dieu Pour Des Canards Sauvages",
+            "Faut pas prendre les enfants du bon dieu pour des canards sauvages"
           ],
           "annee": 1968
         },
@@ -1697,8 +1746,8 @@
           "titres": [
             "La Petite Vertu",
             "A Little Virtuous",
-            "La petite vertu",
             "La Petite vertu",
+            "La petite vertu",
             "Petite Vertu"
           ],
           "annee": 1968
@@ -1750,12 +1799,12 @@
           "titres": [
             "Elle boit pas, elle fume pas, elle drague pas, mais… elle cause !",
             "Elle boit pas, elle fume pas, elle drague pas, mais... elle cause !",
-            "Elle boit pas, elle fume pas, elle drague pas mais ... elle cause",
+            "Elle boit pas, elle fume pas, elle drague pas, mais... elle cause",
             "Elle boit pas, elle fume pas, elle drague pas mais elle cause",
             "Elle boit pas, elle fume pas, elle drague pas mais... elle cause !",
-            "Elle boit pas, elle fume pas, elle drague pas, mais... elle cause",
             "Elle Boit Pas, Elle Fume Pas, Elle Drague Pas, Mais... Elle Cause !",
-            "Elle boit pas, elle fume pas, elle drague pas, mais... elle cause!"
+            "Elle boit pas, elle fume pas, elle drague pas, mais... elle cause!",
+            "Elle boit pas, elle fume pas, elle drague pas mais ... elle cause"
           ],
           "annee": 1970
         },
@@ -1768,10 +1817,10 @@
           "titres": [
             "Le drapeau noir flotte sur la marmite",
             "The Black Flag Waves Over the Scow",
-            "drapeau noir flotte sur la marmite",
             "Le Drapeau noir flotte sur la marmite",
             "Le Drapeau Noir flotte sur la marmite",
-            "Le Drapeau Noir Flotte Sur La Marmite"
+            "Le Drapeau Noir Flotte Sur La Marmite",
+            "drapeau noir flotte sur la marmite"
           ],
           "annee": 1971
         },
@@ -1809,9 +1858,9 @@
           "titres": [
             "Bons baisers... à lundi",
             "Kisses Till Monday",
+            "Bons Baisers À Lundi",
             "Bons baisers a lundi",
-            "Bons baisers à lundi",
-            "Bons Baisers À Lundi"
+            "Bons baisers à lundi"
           ],
           "annee": 1974
         },
@@ -1824,9 +1873,9 @@
           "titres": [
             "OK patron",
             "OK Patron",
-            "O.K. Patron",
+            "Ok patron",
             "O.K. patron",
-            "Ok patron"
+            "O.K. Patron"
           ],
           "annee": 1974
         },
@@ -1878,8 +1927,8 @@
           "titres": [
             "Le Grand Escogriffe",
             "The Big Operator",
-            "Big Operator",
-            "Grand Escogriffe"
+            "Grand Escogriffe",
+            "Big Operator"
           ],
           "annee": 1976
         },
@@ -2045,9 +2094,9 @@
           "titres": [
             "Le Professionnel",
             "The Professional",
-            "Professionnel",
             "Le professionnel",
-            "Malagawi"
+            "Malagawi",
+            "Professionnel"
           ],
           "annee": 1981
         },
@@ -2109,13 +2158,13 @@
           "titres": [
             "La Cage aux folles 3",
             "La Cage aux Folles 3: The Wedding",
-            "Cage aux Folles 3: The Wedding",
-            "Cage aux folles 3",
-            "La cage aux folles 3 - 'elles' se marient",
-            "La Cage aux folles 3 - 'Elles' se marient",
-            "La Cage Aux Folles 3 - 'Elles' Se Marient",
             "La Cage aux folles 3 : Elles se marient",
-            "La Cage aux folles III"
+            "La Cage aux folles III",
+            "La cage aux folles 3 - 'elles' se marient",
+            "La Cage Aux Folles 3 - 'Elles' Se Marient",
+            "La Cage aux folles 3 - 'Elles' se marient",
+            "Cage aux folles 3",
+            "Cage aux Folles 3: The Wedding"
           ],
           "annee": 1985
         },
