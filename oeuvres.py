@@ -7,6 +7,10 @@ Pour chaque auteur de watchlist.json, récupère sur Wikidata les œuvres
   - scénariste (P58)        → rôle « scénario »
   - créateur/créatrice (P170) → rôle « création » (séries surtout)
 
+Passe par l'API classique de Wikidata (recherche haswbstatement puis
+wbgetentities), pas par le service SPARQL : celui-ci répond souvent
+« 429 Too Many Requests » ou expire depuis les machines de GitHub.
+
 Pickx ne donne pas les scénaristes : c'est ce fichier qui permet au radar
 de reconnaître les œuvres dans la grille, par leur titre (et l'année).
 
@@ -31,15 +35,15 @@ import json
 import os
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 
-SPARQL = "https://query.wikidata.org/sparql"
 API = "https://www.wikidata.org/w/api.php"
 HEADERS = {
     "User-Agent": "radar-scenario/1.0 (https://github.com/azertida/radar-scenario)",
-    "Accept": "application/sparql-results+json",
+    "Accept": "application/json",
 }
 
 # Types d'œuvres retenus : ces types et tous leurs sous-types
@@ -48,32 +52,41 @@ TYPES = {
     "Q11424": "film",
     "Q5398426": "série",
 }
+PROPRIETES = {"P58": "scénario", "P170": "création"}
+PROFONDEUR_MAX = 8  # étages de « sous-classe de » explorés pour classer un type
 
 MOTS_METIER = ("scénar", "dialog", "screenwriter", "writer", "réalisat", "cinéaste",
                "film director", "filmmaker")
 
 
-def http_json(url, params, tentatives=3):
-    url = f"{url}?{urllib.parse.urlencode(params)}"
+def api(params, tentatives=4):
+    """Appel à l'API Wikidata, en respectant le délai demandé en cas de 429."""
+    params = dict(params, format="json", maxlag="5")
+    url = f"{API}?{urllib.parse.urlencode(params)}"
     erreur = None
     for essai in range(1, tentatives + 1):
         try:
             req = urllib.request.Request(url, headers=HEADERS)
             with urllib.request.urlopen(req, timeout=60) as r:
-                return json.loads(r.read().decode("utf-8"))
+                data = json.loads(r.read().decode("utf-8"))
+            if "error" in data:
+                raise RuntimeError(data["error"].get("info", data["error"]))
+            return data
+        except urllib.error.HTTPError as e:
+            erreur = e
+            attente = int(e.headers.get("Retry-After") or 0) or 10 * essai
         except Exception as e:
             erreur = e
-            print(f"   ⚠️  essai {essai}/{tentatives} : {e}", file=sys.stderr)
-            time.sleep(3 * essai)
+            attente = 10 * essai
+        print(f"   ⚠️  essai {essai}/{tentatives} : {erreur} — nouvel essai dans {attente} s", file=sys.stderr)
+        time.sleep(min(attente, 120))
     raise RuntimeError(erreur)
 
 
 def chercher_qid(nom):
     """Trouve l'identifiant Wikidata d'un auteur à partir de son nom."""
-    data = http_json(API, {
-        "action": "wbsearchentities", "search": nom, "language": "fr",
-        "uselang": "fr", "type": "item", "limit": 7, "format": "json",
-    })
+    data = api({"action": "wbsearchentities", "search": nom, "language": "fr",
+                "uselang": "fr", "type": "item", "limit": 7})
     resultats = data.get("search") or []
     for r in resultats:
         desc = (r.get("description") or "").lower()
@@ -86,80 +99,103 @@ def chercher_qid(nom):
     return None
 
 
-REQUETE = """
-SELECT ?oeuvre ?type ?role ?fr ?en ?orig ?annee
-       (GROUP_CONCAT(DISTINCT ?alt; separator="|") AS ?alts)
-WHERE {
-  { ?oeuvre wdt:P58 wd:%(qid)s . BIND("scénario" AS ?role) }
-  UNION
-  { ?oeuvre wdt:P170 wd:%(qid)s . BIND("création" AS ?role) }
-  ?oeuvre wdt:P31 ?type .
-  OPTIONAL { ?oeuvre rdfs:label ?fr . FILTER(LANG(?fr) = "fr") }
-  OPTIONAL { ?oeuvre rdfs:label ?en . FILTER(LANG(?en) = "en") }
-  OPTIONAL { ?oeuvre wdt:P1476 ?orig . }
-  OPTIONAL { ?oeuvre wdt:P577 ?date . BIND(YEAR(?date) AS ?annee) }
-  OPTIONAL { ?oeuvre skos:altLabel ?alt . FILTER(LANG(?alt) IN ("fr", "en")) }
-}
-GROUP BY ?oeuvre ?type ?role ?fr ?en ?orig ?annee
-"""
+def items_avec(propriete, qid):
+    """Identifiants des fiches qui ont « propriete = qid » (ex. P58 = Billy Wilder)."""
+    ids, offset = [], 0
+    while True:
+        data = api({"action": "query", "list": "search", "srnamespace": "0",
+                    "srsearch": f"haswbstatement:{propriete}={qid}",
+                    "srlimit": "500", "sroffset": str(offset), "srprop": ""})
+        ids += [r["title"] for r in data["query"]["search"]]
+        suite = data.get("continue", {}).get("sroffset")
+        if not suite:
+            return ids
+        offset = suite
 
-# Deuxième requête, légère : parmi les types trouvés, lesquels sont des
-# films ou des séries (directement ou par sous-type : sitcom, film noir…)
-REQUETE_TYPES = """
-SELECT DISTINCT ?t ?base WHERE {
-  VALUES ?t { %(types)s }
-  VALUES ?base { %(bases)s }
-  ?t wdt:P279* ?base .
-}
-"""
+
+def fiches(ids, props="labels|aliases|claims"):
+    """Fiches Wikidata complètes, par paquets de 50."""
+    res = {}
+    ids = list(ids)
+    for i in range(0, len(ids), 50):
+        data = api({"action": "wbgetentities", "ids": "|".join(ids[i:i + 50]),
+                    "props": props, "languages": "fr|en"})
+        res.update(data.get("entities") or {})
+        time.sleep(0.5)
+    return res
+
+
+def valeurs(fiche, propriete):
+    """Valeurs d'une propriété : identifiants (Q…), textes ou dates."""
+    out = []
+    for c in (fiche.get("claims") or {}).get(propriete, []):
+        v = c.get("mainsnak", {}).get("datavalue", {}).get("value")
+        if isinstance(v, dict):
+            v = v.get("id") or v.get("text") or v.get("time")
+        if v:
+            out.append(v)
+    return out
+
+
+_genres = {}  # cache : type → 'film' | 'série' | None
 
 
 def classer_types(types):
-    """{type Wikidata: 'film' | 'série'} pour les types reconnus."""
-    if not types:
-        return {}
-    data = http_json(SPARQL, {"query": REQUETE_TYPES % {
-        "types": " ".join(f"wd:{t}" for t in sorted(types)),
-        "bases": " ".join(f"wd:{b}" for b in TYPES),
-    }, "format": "json"})
-    genres = {}
-    for b in data["results"]["bindings"]:
-        t = b["t"]["value"].rsplit("/", 1)[-1]
-        g = TYPES[b["base"]["value"].rsplit("/", 1)[-1]]
-        if genres.get(t) != "série":  # série l'emporte sur film
-            genres[t] = g
-    return genres
+    """Remonte « sous-classe de » (P279) pour savoir quels types sont des films ou des séries."""
+    a_faire = [t for t in types if t not in _genres]
+    if not a_faire:
+        return
+    parents = {}               # type → ses classes parentes
+    frontiere = set(a_faire)
+    for _ in range(PROFONDEUR_MAX):
+        frontiere -= set(parents) | set(TYPES)
+        if not frontiere:
+            break
+        for tid, f in fiches(frontiere, props="claims").items():
+            parents[tid] = valeurs(f, "P279")
+        frontiere = {p for ps in parents.values() for p in ps}
+
+    def genre(t, vus=()):
+        if t in TYPES:
+            return TYPES[t]
+        if t in vus:
+            return None
+        trouves = {genre(p, vus + (t,)) for p in parents.get(t, [])}
+        return "série" if "série" in trouves else ("film" if "film" in trouves else None)
+
+    for t in a_faire:
+        _genres[t] = genre(t)
 
 
 def filmographie(qid):
     """Œuvres d'un auteur : liste de dicts {wikidata, type, roles, titres, annee}."""
-    data = http_json(SPARQL, {"query": REQUETE % {"qid": qid}, "format": "json"})
-    lignes = data["results"]["bindings"]
-    v = lambda b, k: b.get(k, {}).get("value")
-    genres = classer_types({v(b, "type").rsplit("/", 1)[-1] for b in lignes})
-
-    oeuvres = {}
-    for b in lignes:
-        genre = genres.get(v(b, "type").rsplit("/", 1)[-1])
-        oid = v(b, "oeuvre").rsplit("/", 1)[-1]
-        o = oeuvres.setdefault(oid, {"wikidata": oid, "type": None,
-                                     "roles": set(), "titres": [], "annee": None})
-        if genre and o["type"] != "série":
-            o["type"] = genre
-        o["roles"].add(v(b, "role"))
-        for t in [v(b, "fr"), v(b, "orig"), v(b, "en")] + (v(b, "alts") or "").split("|"):
-            if t and t not in o["titres"]:
-                o["titres"].append(t)
-        if v(b, "annee"):
-            a = int(float(v(b, "annee")))
-            o["annee"] = a if o["annee"] is None else min(o["annee"], a)  # première sortie
+    roles = {}
+    for prop, role in PROPRIETES.items():
+        for oid in items_avec(prop, qid):
+            roles.setdefault(oid, set()).add(role)
+    if not roles:
+        return []
+    entites = fiches(roles)
+    classer_types({t for f in entites.values() for t in valeurs(f, "P31")})
 
     resultat = []
-    for o in oeuvres.values():
-        if not o["type"] or not o["titres"]:  # épisodes, pièces, livres… : écartés
+    for oid, f in entites.items():
+        genres = {_genres.get(t) for t in valeurs(f, "P31")}
+        genre = "série" if "série" in genres else ("film" if "film" in genres else None)
+        if not genre:  # épisodes, pièces, livres… : écartés
             continue
-        o["roles"] = sorted(o["roles"])
-        resultat.append(o)
+        titres = []
+        lab, ali = f.get("labels") or {}, f.get("aliases") or {}
+        candidats = ([lab.get("fr", {}).get("value")] + valeurs(f, "P1476") + [lab.get("en", {}).get("value")]
+                     + [a["value"] for lg in ("fr", "en") for a in ali.get(lg, [])])
+        for t in candidats:
+            if t and t not in titres:
+                titres.append(t)
+        if not titres:
+            continue
+        annees = [int(d[1:5]) for d in valeurs(f, "P577") if d[1:5].isdigit()]
+        resultat.append({"wikidata": oid, "type": genre, "roles": sorted(roles[oid]),
+                         "titres": titres, "annee": min(annees) if annees else None})
     resultat.sort(key=lambda o: (o["annee"] or 9999, o["titres"][0]))
     return resultat
 
@@ -194,7 +230,7 @@ def main():
             continue
         print(f"   {len(oeuvres)} œuvres", file=sys.stderr)
         sortie.append({"nom": nom, "wikidata": qid, "oeuvres": oeuvres})
-        time.sleep(1)  # politesse envers Wikidata
+        time.sleep(2)  # politesse envers Wikidata
 
     if not any(a.get("oeuvres") for a in sortie):
         sys.exit("❌ Aucune œuvre récupérée : oeuvres.json n'est pas modifié.")
