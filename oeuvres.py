@@ -41,6 +41,7 @@ import urllib.request
 from datetime import datetime, timezone
 
 API = "https://www.wikidata.org/w/api.php"
+WIKIPEDIA = "https://fr.wikipedia.org/w/api.php"
 HEADERS = {
     "User-Agent": "radar-scenario/1.0 (https://github.com/azertida/radar-scenario)",
     "Accept": "application/json",
@@ -59,10 +60,10 @@ MOTS_METIER = ("scénar", "dialog", "screenwriter", "writer", "réalisat", "cin�
                "film director", "filmmaker")
 
 
-def api(params, tentatives=4):
-    """Appel à l'API Wikidata, en respectant le délai demandé en cas de 429."""
+def api(params, tentatives=4, base=None):
+    """Appel à l'API Wikidata (ou Wikipédia), en respectant le délai demandé en cas de 429."""
     params = dict(params, format="json")
-    url = f"{API}?{urllib.parse.urlencode(params)}"
+    url = f"{base or API}?{urllib.parse.urlencode(params)}"
     erreur = None
     for essai in range(1, tentatives + 1):
         try:
@@ -173,6 +174,11 @@ def filmographie(qid):
     for prop, role in PROPRIETES.items():
         for oid in items_avec(prop, qid):
             roles.setdefault(oid, set()).add(role)
+    return construire(roles)
+
+
+def construire(roles):
+    """{QID: rôles} → œuvres (films et séries seulement), avec titres, année, type."""
     if not roles:
         return []
     entites = fiches(roles)
@@ -200,6 +206,86 @@ def filmographie(qid):
     return resultat
 
 
+# ============================================================
+# COMPLÉMENT WIKIPÉDIA
+# ============================================================
+# Wikidata n'a pas de crédit « dialogues » et oublie des œuvres. L'article
+# Wikipédia (fr) de l'auteur a souvent une filmographie détaillée : on y
+# prend les LIENS des sections d'écriture, puis chaque film lié passe par
+# sa fiche Wikidata (titres, année, type). On ne lit pas le texte libre.
+
+ECRITURE = ("scénar", "dialog", "adapt", "auteur", "écri", "scripte")
+EXCLUS = ("acteur", "actrice", "interpr", "réalisat", "producti", "musique",
+          "théâtre", "roman", "livre", "ouvrage", "bibliograph", "discograph",
+          "distinction", "récompense", "hommage", "voir aussi", "notes", "référence")
+
+
+def article_wikipedia(qid, impose=None):
+    """Titre de l'article Wikipédia (fr) de l'auteur."""
+    if impose:
+        return impose
+    data = api({"action": "wbgetentities", "ids": qid, "props": "sitelinks", "sitefilter": "frwiki"})
+    lien = ((data.get("entities") or {}).get(qid, {}).get("sitelinks") or {}).get("frwiki")
+    return lien["title"] if lien else None
+
+
+def sections_ecriture(article):
+    """Numéros des sections à lire, et ceux à retrancher (acteur, réalisateur…)."""
+    data = api({"action": "parse", "page": article, "prop": "sections", "redirects": "1"}, base=WIKIPEDIA)
+    sections = data.get("parse", {}).get("sections") or []
+    nom = lambda sec: sec.get("line", "").lower()
+    # « Réalisateur et scénariste » compte : il a écrit ces films
+    ecriture = [sec for sec in sections if any(m in nom(sec) for m in ECRITURE)]
+    if ecriture:
+        return [sec["index"] for sec in ecriture], []
+    # Pas de section d'écriture : on prend « Filmographie » sans ses sous-sections exclues
+    filmo = [sec for sec in sections if "filmo" in nom(sec)]
+    if not filmo:
+        return [], []
+    racine = filmo[0]
+    sous = [sec for sec in sections if sec.get("number", "").startswith(racine.get("number", "") + ".")]
+    return [racine["index"]], [sec["index"] for sec in sous if any(m in nom(sec) for m in EXCLUS)]
+
+
+def liens_section(article, index):
+    data = api({"action": "parse", "page": article, "prop": "links", "section": index,
+                "redirects": "1"}, base=WIKIPEDIA)
+    return {l["*"] for l in data.get("parse", {}).get("links") or [] if l.get("ns") == 0 and "exists" in l}
+
+
+def qids_des_pages(titres):
+    """Titres d'articles Wikipédia → identifiants Wikidata."""
+    qids, titres = set(), sorted(titres)
+    for i in range(0, len(titres), 50):
+        data = api({"action": "query", "prop": "pageprops", "ppprop": "wikibase_item",
+                    "redirects": "1", "titles": "|".join(titres[i:i + 50])}, base=WIKIPEDIA)
+        for page in (data.get("query", {}).get("pages") or {}).values():
+            q = page.get("pageprops", {}).get("wikibase_item")
+            if q:
+                qids.add(q)
+        time.sleep(0.5)
+    return qids
+
+
+def complement_wikipedia(qid, impose=None):
+    """{QID d'œuvre: {'écriture (Wikipédia)'}} trouvés dans l'article de l'auteur."""
+    article = article_wikipedia(qid, impose)
+    if not article:
+        print("   (pas d'article Wikipédia en français)", file=sys.stderr)
+        return {}
+    a_lire, a_retirer = sections_ecriture(article)
+    if not a_lire:
+        print(f"   (Wikipédia « {article} » : aucune section de filmographie reconnue)", file=sys.stderr)
+        return {}
+    liens = set()
+    for i in a_lire:
+        liens |= liens_section(article, i)
+    for i in a_retirer:
+        liens -= liens_section(article, i)
+    print(f"   Wikipédia « {article} » : {len(liens)} liens dans les sections d'écriture", file=sys.stderr)
+    return {q: {"écriture (Wikipédia)"} for q in qids_des_pages(liens)}
+
+
 def main():
     ap = argparse.ArgumentParser(description="Filmographies Wikidata pour Radar Scénario")
     ap.add_argument("--watchlist", default="watchlist.json")
@@ -221,6 +307,16 @@ def main():
         try:
             qid = a.get("wikidata") or chercher_qid(nom)
             oeuvres = filmographie(qid) if qid else []
+            if qid and a.get("wikipedia") is not False:
+                try:
+                    connus = {o["wikidata"] for o in oeuvres}
+                    extra = {q: r for q, r in complement_wikipedia(qid, a.get("wikipedia")).items()
+                             if q not in connus and q != qid}
+                    ajouts = construire(extra)
+                    print(f"   + {len(ajouts)} œuvres trouvées seulement dans Wikipédia", file=sys.stderr)
+                    oeuvres = sorted(oeuvres + ajouts, key=lambda o: (o["annee"] or 9999, o["titres"][0]))
+                except RuntimeError as e:
+                    print(f"   ⚠️  complément Wikipédia indisponible : {e}", file=sys.stderr)
         except RuntimeError as e:
             print(f"   ⚠️  Wikidata indisponible : {e}", file=sys.stderr)
             qid, oeuvres = a.get("wikidata"), []

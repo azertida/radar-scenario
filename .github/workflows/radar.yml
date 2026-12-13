@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Mettre à jour les filmographies (Wikidata)
+      - name: Mettre à jour les filmographies (Wikidata + Wikipédia)
         # En cas de souci, oeuvres.py garde la version précédente
         # au lieu d'arrêter le radar.
         continue-on-error: true
