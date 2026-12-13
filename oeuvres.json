@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:28:14.226511+00:00",
+  "generated_at": "2026-12-13T14:32:05.125227+00:00",
   "source": "Wikidata",
   "auteurs": [
     {
@@ -225,6 +225,20 @@
           "annee": 1933
         },
         {
+          "wikidata": "Q3227150",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Le Sexe faible",
+            "The Weaker Sex",
+            "Sexe faible",
+            "Weaker Sex"
+          ],
+          "annee": 1933
+        },
+        {
           "wikidata": "Q3275400",
           "type": "film",
           "roles": [
@@ -365,6 +379,29 @@
           "annee": 1939
         },
         {
+          "wikidata": "Q3567639",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "What a Life",
+            "What a life"
+          ],
+          "annee": 1939
+        },
+        {
+          "wikidata": "Q2268255",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Rhythm on the River"
+          ],
+          "annee": 1940
+        },
+        {
           "wikidata": "Q1390900",
           "type": "film",
           "roles": [
@@ -400,6 +437,18 @@
             "Par la porte d’or"
           ],
           "annee": 1941
+        },
+        {
+          "wikidata": "Q749755",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Six destins",
+            "Tales of Manhattan"
+          ],
+          "annee": 1942
         },
         {
           "wikidata": "Q1195357",
@@ -678,6 +727,17 @@
           "annee": 1966
         },
         {
+          "wikidata": "Q591272",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Casino Royale"
+          ],
+          "annee": 1967
+        },
+        {
           "wikidata": "Q604180",
           "type": "film",
           "roles": [
@@ -782,6 +842,17 @@
           "annee": 2019
         },
         {
+          "wikidata": "Q22442731",
+          "type": "série",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Crashing"
+          ],
+          "annee": null
+        },
+        {
           "wikidata": "Q16868648",
           "type": "série",
           "roles": [
@@ -827,6 +898,18 @@
           "annee": 1949
         },
         {
+          "wikidata": "Q3352234",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "On n'aime qu'une fois",
+            "One Only Loves Once"
+          ],
+          "annee": 1949
+        },
+        {
           "wikidata": "Q3332757",
           "type": "film",
           "roles": [
@@ -839,6 +922,19 @@
             "Mefiez-vous des blondes"
           ],
           "annee": 1950
+        },
+        {
+          "wikidata": "Q583859",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Caroline chérie",
+            "Caroline Chérie",
+            "Caroline Cherie"
+          ],
+          "annee": 1951
         },
         {
           "wikidata": "Q3098437",
@@ -1035,6 +1131,18 @@
           "annee": 1954
         },
         {
+          "wikidata": "Q1992200",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Poisson d'avril",
+            "April Fish"
+          ],
+          "annee": 1954
+        },
+        {
           "wikidata": "Q3412727",
           "type": "film",
           "roles": [
@@ -1073,6 +1181,45 @@
           "annee": 1955
         },
         {
+          "wikidata": "Q3511308",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Série noire",
+            "Leur compte sera réglé"
+          ],
+          "annee": 1955
+        },
+        {
+          "wikidata": "Q3001498",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Courte Tête",
+            "Courte tête",
+            "Courte tete"
+          ],
+          "annee": 1956
+        },
+        {
+          "wikidata": "Q3010520",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "La Bande à papa",
+            "La Bande a papa",
+            "Bande à papa",
+            "Bande a papa"
+          ],
+          "annee": 1956
+        },
+        {
           "wikidata": "Q761546",
           "type": "film",
           "roles": [
@@ -1082,6 +1229,18 @@
             "Le Sang à la tête",
             "Blood to the Head",
             "Sang à la tête"
+          ],
+          "annee": 1956
+        },
+        {
+          "wikidata": "Q3286046",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Mannequins de Paris",
+            "Mannequins of Paris"
           ],
           "annee": 1956
         },
@@ -1208,6 +1367,19 @@
           "annee": 1958
         },
         {
+          "wikidata": "Q2807300",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "125, rue Montmartre",
+            "125",
+            "125 rue Montmartre"
+          ],
+          "annee": 1959
+        },
+        {
           "wikidata": "Q2860192",
           "type": "film",
           "roles": [
@@ -1233,6 +1405,21 @@
             "Babette Goes to War",
             "Babette s'en va t'en guerre",
             "Babette s'en va en guerre"
+          ],
+          "annee": 1959
+        },
+        {
+          "wikidata": "Q3206959",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "La Bête à l'affût",
+            "La bête à l'affût",
+            "La Bête À L'affût",
+            "La Bete a l'affut",
+            "Bête à l'affût"
           ],
           "annee": 1959
         },
@@ -1264,6 +1451,19 @@
           "annee": 1959
         },
         {
+          "wikidata": "Q3400638",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Pourquoi viens-tu si tard ?",
+            "Too Late to Love",
+            "Pourquoi viens-tu si tard?"
+          ],
+          "annee": 1959
+        },
+        {
           "wikidata": "Q3411617",
           "type": "film",
           "roles": [
@@ -1288,6 +1488,25 @@
           "annee": 1959
         },
         {
+          "wikidata": "Q3209243",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "La Française et l'Amour",
+            "Love and the Frenchwoman",
+            "La française et l'amour",
+            "La Française Et L'amour",
+            "La Francaise et l'amour",
+            "La Française et l'amour",
+            "La Française et l’Amour",
+            "La Française et l’amour",
+            "Française et l'Amour"
+          ],
+          "annee": 1960
+        },
+        {
           "wikidata": "Q3220315",
           "type": "film",
           "roles": [
@@ -1310,6 +1529,19 @@
             "The Old Guard",
             "Vieux de la vieille",
             "Old Guard"
+          ],
+          "annee": 1960
+        },
+        {
+          "wikidata": "Q3494335",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Spécial Noël : Jean Gabin",
+            "Spécial noël : jean gabin",
+            "Special Noel : Jean Gabin"
           ],
           "annee": 1960
         },
@@ -1354,6 +1586,19 @@
             "Le Cave se rebiffe",
             "cave se rebiffe",
             "Counterfeiters of Paris"
+          ],
+          "annee": 1961
+        },
+        {
+          "wikidata": "Q934263",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Les Amours célèbres",
+            "Famous Love Affairs",
+            "Amours célèbres"
           ],
           "annee": 1961
         },
@@ -1429,6 +1674,18 @@
             "A Monkey in Winter"
           ],
           "annee": 1962
+        },
+        {
+          "wikidata": "Q2633215",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Carambolages",
+            "Carom Shots"
+          ],
+          "annee": 1963
         },
         {
           "wikidata": "Q3228295",
@@ -1723,6 +1980,19 @@
           "annee": 1967
         },
         {
+          "wikidata": "Q584212",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Un idiot à Paris",
+            "Idiot in Paris",
+            "idiot à Paris"
+          ],
+          "annee": 1967
+        },
+        {
           "wikidata": "Q3067512",
           "type": "film",
           "roles": [
@@ -1809,6 +2079,22 @@
           "annee": 1970
         },
         {
+          "wikidata": "Q3221949",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Le Cri du cormoran le soir au-dessus des jonques",
+            "Cry of the Cormoran",
+            "Le cri du cormoran le soir au-dessus des jonques",
+            "Le Cri Du Cormoran Le Soir Au-Dessus Des Jonques",
+            "Le Cri du cormoran le soir au dessus des jonques",
+            "Cri du cormoran le soir au-dessus des jonques"
+          ],
+          "annee": 1971
+        },
+        {
           "wikidata": "Q3228432",
           "type": "film",
           "roles": [
@@ -1861,6 +2147,20 @@
             "Bons Baisers À Lundi",
             "Bons baisers a lundi",
             "Bons baisers à lundi"
+          ],
+          "annee": 1974
+        },
+        {
+          "wikidata": "Q2986181",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Comment réussir quand on est con et pleurnichard",
+            "Comment réussir... quand on est con et pleurnichard",
+            "Comment Réussir Quand On Est Con Et Pleurnichard",
+            "Comment reussir quand on est con et pleurnichard"
           ],
           "annee": 1974
         },
@@ -1998,6 +2298,22 @@
           "annee": 1979
         },
         {
+          "wikidata": "Q3236535",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Les Égouts du paradis",
+            "Les égouts du paradis",
+            "Les Égouts Du Paradis",
+            "Les Egouts du paradis",
+            "Égouts du paradis",
+            "Egouts du paradis"
+          ],
+          "annee": 1979
+        },
+        {
           "wikidata": "Q3203157",
           "type": "film",
           "roles": [
@@ -2111,6 +2427,18 @@
             "Espion lève-toi"
           ],
           "annee": 1982
+        },
+        {
+          "wikidata": "Q847442",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Canicule",
+            "Dog Day"
+          ],
+          "annee": 1983
         },
         {
           "wikidata": "Q1107196",
