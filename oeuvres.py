@@ -93,8 +93,7 @@ WHERE {
   { ?oeuvre wdt:P58 wd:%(qid)s . BIND("scénario" AS ?role) }
   UNION
   { ?oeuvre wdt:P170 wd:%(qid)s . BIND("création" AS ?role) }
-  ?oeuvre wdt:P31/wdt:P279* ?type .
-  VALUES ?type { %(types)s }
+  ?oeuvre wdt:P31 ?type .
   OPTIONAL { ?oeuvre rdfs:label ?fr . FILTER(LANG(?fr) = "fr") }
   OPTIONAL { ?oeuvre rdfs:label ?en . FILTER(LANG(?en) = "en") }
   OPTIONAL { ?oeuvre wdt:P1476 ?orig . }
@@ -104,30 +103,60 @@ WHERE {
 GROUP BY ?oeuvre ?type ?role ?fr ?en ?orig ?annee
 """
 
+# Deuxième requête, légère : parmi les types trouvés, lesquels sont des
+# films ou des séries (directement ou par sous-type : sitcom, film noir…)
+REQUETE_TYPES = """
+SELECT DISTINCT ?t ?base WHERE {
+  VALUES ?t { %(types)s }
+  VALUES ?base { %(bases)s }
+  ?t wdt:P279* ?base .
+}
+"""
+
+
+def classer_types(types):
+    """{type Wikidata: 'film' | 'série'} pour les types reconnus."""
+    if not types:
+        return {}
+    data = http_json(SPARQL, {"query": REQUETE_TYPES % {
+        "types": " ".join(f"wd:{t}" for t in sorted(types)),
+        "bases": " ".join(f"wd:{b}" for b in TYPES),
+    }, "format": "json"})
+    genres = {}
+    for b in data["results"]["bindings"]:
+        t = b["t"]["value"].rsplit("/", 1)[-1]
+        g = TYPES[b["base"]["value"].rsplit("/", 1)[-1]]
+        if genres.get(t) != "série":  # série l'emporte sur film
+            genres[t] = g
+    return genres
+
 
 def filmographie(qid):
     """Œuvres d'un auteur : liste de dicts {wikidata, type, roles, titres, annee}."""
-    types = " ".join(f"wd:{t}" for t in TYPES)
-    data = http_json(SPARQL, {"query": REQUETE % {"qid": qid, "types": types}, "format": "json"})
+    data = http_json(SPARQL, {"query": REQUETE % {"qid": qid}, "format": "json"})
+    lignes = data["results"]["bindings"]
+    v = lambda b, k: b.get(k, {}).get("value")
+    genres = classer_types({v(b, "type").rsplit("/", 1)[-1] for b in lignes})
+
     oeuvres = {}
-    for b in data["results"]["bindings"]:
-        v = lambda k: b.get(k, {}).get("value")
-        oid = v("oeuvre").rsplit("/", 1)[-1]
-        genre = TYPES.get(v("type").rsplit("/", 1)[-1], "film")
-        o = oeuvres.setdefault(oid, {"wikidata": oid, "type": genre,
+    for b in lignes:
+        genre = genres.get(v(b, "type").rsplit("/", 1)[-1])
+        oid = v(b, "oeuvre").rsplit("/", 1)[-1]
+        o = oeuvres.setdefault(oid, {"wikidata": oid, "type": None,
                                      "roles": set(), "titres": [], "annee": None})
-        if genre == "série":  # une œuvre classée à la fois film et série : on la traite en série
-            o["type"] = "série"
-        o["roles"].add(v("role"))
-        for t in [v("fr"), v("orig"), v("en")] + (v("alts") or "").split("|"):
+        if genre and o["type"] != "série":
+            o["type"] = genre
+        o["roles"].add(v(b, "role"))
+        for t in [v(b, "fr"), v(b, "orig"), v(b, "en")] + (v(b, "alts") or "").split("|"):
             if t and t not in o["titres"]:
                 o["titres"].append(t)
-        if v("annee"):
-            a = int(float(v("annee")))
+        if v(b, "annee"):
+            a = int(float(v(b, "annee")))
             o["annee"] = a if o["annee"] is None else min(o["annee"], a)  # première sortie
+
     resultat = []
     for o in oeuvres.values():
-        if not o["titres"]:
+        if not o["type"] or not o["titres"]:  # épisodes, pièces, livres… : écartés
             continue
         o["roles"] = sorted(o["roles"])
         resultat.append(o)
