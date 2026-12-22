@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T18:16:15.938809+00:00",
-  "window_start": "2026-12-21",
-  "window_end": "2026-12-21",
+  "generated_at": "2026-12-22T12:52:43.856843+00:00",
+  "window_start": "2026-12-29",
+  "window_end": "2026-12-29",
   "source": "Pickx (grille) + Wikidata (filmographies)",
   "watchlist_size": 3,
   "watchlist": [
@@ -9,6 +9,39 @@
     "Phoebe Waller-Bridge",
     "Michel Audiard"
   ],
-  "count": 0,
-  "programmes": []
+  "count": 1,
+  "programmes": [
+    {
+      "start": "2026-12-29T08:35:00+00:00",
+      "stop": "2026-12-29T10:20:00+00:00",
+      "channel": "BBC Two",
+      "title": "Double Indemnity",
+      "subtitle": "",
+      "year": 1944,
+      "matched_author": "Billy Wilder",
+      "authors": [
+        "Billy Wilder"
+      ],
+      "roles": [
+        "scénario"
+      ],
+      "work_type": "film",
+      "work_year": 1944,
+      "wikidata": "Q478209",
+      "certainty": "sûr",
+      "directors": [
+        "Billy Wilder"
+      ],
+      "actors": [
+        "Barbara Stanwyck",
+        "Fred MacMurray",
+        "Edward G. Robinson",
+        "Porter Hall",
+        "Jean Heather",
+        "Tom Powers"
+      ],
+      "description": "An insurance salesman is seduced by a conniving woman into a scheme to murder her husband and make it look like an accident in order to collect his impressive life insurance policy. Robinson) looks into the case, and gradually begins to uncover the sinister truth.",
+      "category": "Thriller"
+    }
+  ]
 }
