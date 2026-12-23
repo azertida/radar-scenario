@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T16:02:49.297787+00:00",
+  "generated_at": "2026-12-23T16:51:37.992045+00:00",
   "source": "Wikidata",
   "auteurs": [
     {
@@ -2837,6 +2837,475 @@
             "Julie & Julia"
           ],
           "annee": 2009
+        }
+      ]
+    },
+    {
+      "nom": "Carrie Fisher",
+      "wikidata": "Q108941",
+      "oeuvres": [
+        {
+          "wikidata": "Q309153",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Chantons sous la pluie",
+            "Singin' in the Rain"
+          ],
+          "annee": 1952
+        },
+        {
+          "wikidata": "Q2589754",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "À la recherche de Garbo",
+            "Garbo Talks"
+          ],
+          "annee": 1984
+        },
+        {
+          "wikidata": "Q845057",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Hannah et ses sœurs",
+            "Hannah and Her Sisters",
+            "Hannah et ses soeurs"
+          ],
+          "annee": 1986
+        },
+        {
+          "wikidata": "Q1740544",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Les Banlieusards",
+            "The 'Burbs",
+            "Banlieusards",
+            "'Burbs",
+            "The Burbs",
+            "Burbs"
+          ],
+          "annee": 1989
+        },
+        {
+          "wikidata": "Q471169",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Quand Harry rencontre Sally",
+            "When Harry Met Sally",
+            "Quand Harry rencontre Sally...",
+            "When Harry Met Sally..."
+          ],
+          "annee": 1989
+        },
+        {
+          "wikidata": "Q1427222",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Bons Baisers d'Hollywood",
+            "Postcards from the Edge",
+            "Bons Baisers d’Hollywood"
+          ],
+          "annee": 1990
+        },
+        {
+          "wikidata": "Q646389",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Hook ou la Revanche du capitaine Crochet",
+            "Hook"
+          ],
+          "annee": 1991
+        },
+        {
+          "wikidata": "Q751769",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "L'Arme fatale 3",
+            "Lethal Weapon 3",
+            "Arme fatale 3"
+          ],
+          "annee": 1992
+        },
+        {
+          "wikidata": "Q776302",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Sister Act",
+            "Rock n' nonne"
+          ],
+          "annee": 1992
+        },
+        {
+          "wikidata": "Q858840",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Last Action Hero",
+            "Le Dernier des héros",
+            "Jack Slater"
+          ],
+          "annee": 1993
+        },
+        {
+          "wikidata": "Q950139",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Made in America"
+          ],
+          "annee": 1993
+        },
+        {
+          "wikidata": "Q1753552",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Quand Harriet découpe Charlie !",
+            "So I Married an Axe Murderer",
+            "Quand Harriet découpe Charlie"
+          ],
+          "annee": 1993
+        },
+        {
+          "wikidata": "Q451630",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "La Rivière sauvage",
+            "The River Wild",
+            "La Rivière Sauvage",
+            "Rivière sauvage",
+            "River Wild"
+          ],
+          "annee": 1994
+        },
+        {
+          "wikidata": "Q2301732",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "La Surprise",
+            "Milk Money",
+            "Surprise"
+          ],
+          "annee": 1994
+        },
+        {
+          "wikidata": "Q1420668",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "My Girl 2",
+            "Copain"
+          ],
+          "annee": 1994
+        },
+        {
+          "wikidata": "Q2070564",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Rendez-vous avec le destin",
+            "Love Affair"
+          ],
+          "annee": 1994
+        },
+        {
+          "wikidata": "Q495513",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Alerte !",
+            "Outbreak"
+          ],
+          "annee": 1995
+        },
+        {
+          "wikidata": "Q1538804",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Leçons de séduction",
+            "The Mirror Has Two Faces",
+            "Lecons de seduction",
+            "Mirror Has Two Faces"
+          ],
+          "annee": 1996
+        },
+        {
+          "wikidata": "Q1133316",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Wedding Singer : Demain, on se marie !",
+            "The Wedding Singer",
+            "Wedding Singer, demain on se marie",
+            "Wedding Singer : demain on se marie",
+            "Demain on se marie",
+            "Wedding singer - Demain on se marie!",
+            "'' The Wedding Singer ''",
+            "Wedding Singer"
+          ],
+          "annee": 1998
+        },
+        {
+          "wikidata": "Q165713",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Star Wars, épisode I : La Menace fantôme",
+            "Star Wars Episode I: The Phantom Menace9999",
+            "Звёздные войны. Эпизод I: Скрытая угроза",
+            "スター・ウォーズ エピソード1／ファントム・メナス",
+            "스타워즈 에피소드 1: 보이지 않는 위험",
+            "Star Wars: Episode I – The Phantom Menace",
+            "La Guerre des étoiles I",
+            "Star Wars épisode 1",
+            "Star Wars episode I - The Phantom Menace",
+            "Star Wars, épisode I : La menace fantome",
+            "Star Wars: La menace fantôme",
+            "La Guerre des étoiles, épisode I",
+            "Star Wars : episode I - La Menace fantome",
+            "Episode 1 star wars",
+            "Star Wars I",
+            "Star Wars Episode I : La Menace fantôme",
+            "Star Wars : épisode I - La Menace fantome",
+            "La Guerre des étoiles, épisode I : La Menace fantôme",
+            "Star Wars, épisode I:La Menace fantôme",
+            "Star Wars Episode I",
+            "Star Wars Episode I - The Phantom Menace",
+            "Star Wars: Episode I -- The Phantom Menace"
+          ],
+          "annee": 1999
+        },
+        {
+          "wikidata": "Q683734",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Coyote Girls",
+            "Coyote Ugly"
+          ],
+          "annee": 2000
+        },
+        {
+          "wikidata": "Q391784",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Scream 3",
+            "Frissons 3",
+            "Scr3am"
+          ],
+          "annee": 2000
+        },
+        {
+          "wikidata": "Q185507",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Beautés empoisonnées",
+            "Heartbreakers",
+            "Les Enjôleuses"
+          ],
+          "annee": 2001
+        },
+        {
+          "wikidata": "Q3040279",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Drôles de retrouvailles",
+            "These Old Broads"
+          ],
+          "annee": 2001
+        },
+        {
+          "wikidata": "Q832190",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Jay et Bob contre-attaquent",
+            "Jay and Silent Bob Strike Back",
+            "Jay & Bob Contre-Attaquent",
+            "Jay & Silent Bob contre-attaquent"
+          ],
+          "annee": 2001
+        },
+        {
+          "wikidata": "Q1334550",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Kate et Léopold",
+            "Kate & Leopold",
+            "Kate et Leopold",
+            "Kate & Léopold",
+            "Kate and Leopold"
+          ],
+          "annee": 2001
+        },
+        {
+          "wikidata": "Q181069",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Star Wars, épisode II : L’Attaque des clones",
+            "Star Wars: Episode II – Attack of the Clones",
+            "L'Attaque des clones",
+            "Star Wars Episode II",
+            "La Guerre des étoiles, épisode II",
+            "Star Wars, épisode II : L' Attaque des clones",
+            "Star Wars: Attack of the Clones",
+            "Star Wars : épisode II - l'attaque des clones",
+            "Star Wars II",
+            "Star Wars: L'Attaque des clones",
+            "Star Wars : L'Attaque des clones",
+            "Star Wars épisode II : L'Attaque des Clones",
+            "Star Wars, épisode II:L'Attaque des clones",
+            "La Guerres des étoiles, épisode 2",
+            "Star Wars, Episode II: Attack of the Clones",
+            "Star Wars: Episode II -- Attack of the Clones"
+          ],
+          "annee": 2002
+        },
+        {
+          "wikidata": "Q229603",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Charlie's Angels : Les Anges se déchaînent !",
+            "Charlie's Angels: Full Throttle",
+            "Charlie et ses drôles de dames se déchaînent",
+            "Charlie's Angels 2",
+            "Charlie's Angels 2 : Les Anges se déchaînent !",
+            "Charlie et ses drôles de dames 2"
+          ],
+          "annee": 2003
+        },
+        {
+          "wikidata": "Q42051",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Star Wars, épisode III : La Revanche des Sith",
+            "Star Wars Episode III",
+            "Star Wars Épisode III : La revanche des Sith",
+            "Star Wars Episodio III: La venganza de los Sith",
+            "Star Wars Episode III: Die Rache der Sith",
+            "Star Wars Episodio III: La vendetta dei Sith",
+            "スター・ウォーズ エピソード3／シスの復讐",
+            "스타워즈 에피소드 3: 시스의 복수",
+            "Star Wars III. rész – A Sith-ek bosszúja",
+            "Star Wars: Episode III – Revenge of the Sith",
+            "La Revanche des Sith",
+            "La Guerre des étoiles, épisode III : La Revanche des Sith",
+            "Star Wars: Revenge of the Sith",
+            "Star Wars: Episode III -- Revenge of the Sith"
+          ],
+          "annee": 2005
+        },
+        {
+          "wikidata": "Q685962",
+          "type": "série",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Les Aventures du jeune Indiana Jones",
+            "The Young Indiana Jones Chronicles"
+          ],
+          "annee": null
+        },
+        {
+          "wikidata": "Q575373",
+          "type": "série",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Roseanne"
+          ],
+          "annee": null
+        },
+        {
+          "wikidata": "Q35791",
+          "type": "série",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Sex and the City",
+            "Sexe à New York",
+            "SATC"
+          ],
+          "annee": null
         }
       ]
     }

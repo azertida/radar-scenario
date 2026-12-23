@@ -1,18 +1,52 @@
 {
-  "generated_at": "2026-12-23T16:03:09.656095+00:00",
-  "window_start": "2026-12-29",
+  "generated_at": "2026-12-23T16:51:59.998065+00:00",
+  "window_start": "2026-12-25",
   "window_end": "2026-12-29",
   "source": "Pickx (grille) + Wikidata (filmographies)",
-  "watchlist_size": 5,
+  "watchlist_size": 6,
   "watchlist": [
     "Billy Wilder",
     "Phoebe Waller-Bridge",
     "Elsa Marpeau",
     "Michel Audiard",
-    "Nora Ephron"
+    "Nora Ephron",
+    "Carrie Fisher"
   ],
-  "count": 1,
+  "count": 2,
   "programmes": [
+    {
+      "start": "2026-12-25T20:05:00+00:00",
+      "stop": "2026-12-25T21:45:00+00:00",
+      "channel": "France 5",
+      "title": "Chantons sous la pluie",
+      "subtitle": "",
+      "year": 1952,
+      "matched_author": "Carrie Fisher",
+      "authors": [
+        "Carrie Fisher"
+      ],
+      "roles": [
+        "écriture (Wikipédia)"
+      ],
+      "work_type": "film",
+      "work_year": 1952,
+      "wikidata": "Q309153",
+      "certainty": "sûr",
+      "directors": [
+        "Stanley Donen",
+        "Gene Kelly"
+      ],
+      "actors": [
+        "Gene Kelly",
+        "Donald O'Connor",
+        "Debbie Reynolds",
+        "Jean Hagen",
+        "Millard Mitchell",
+        "Rita Moreno"
+      ],
+      "description": "Don Lockwood et Lina Lamont sont le couple star du moment à Hollywood. Mais lorsque le parlant arrive, la voix de crécelle de Lina menace la carrière du duo...",
+      "category": "Musical"
+    },
     {
       "start": "2026-12-29T08:35:00+00:00",
       "stop": "2026-12-29T10:20:00+00:00",
