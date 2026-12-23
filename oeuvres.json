@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T14:32:05.125227+00:00",
+  "generated_at": "2026-12-23T08:42:13.228516+00:00",
   "source": "Wikidata",
   "auteurs": [
     {
@@ -873,6 +873,153 @@
           ],
           "titres": [
             "Tomb Raider"
+          ],
+          "annee": null
+        }
+      ]
+    },
+    {
+      "nom": "Elsa Marpeau",
+      "wikidata": "Q3051728",
+      "oeuvres": [
+        {
+          "wikidata": "Q3331772",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Mystère au Moulin Rouge",
+            "Mystery at the Moulin Rouge"
+          ],
+          "annee": 2011
+        },
+        {
+          "wikidata": "Q16643452",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Indiscrétions"
+          ],
+          "annee": 2013
+        },
+        {
+          "wikidata": "Q13452675",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Odysseus"
+          ],
+          "annee": 2013
+        },
+        {
+          "wikidata": "Q19721365",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "J'ai épousé un inconnu",
+            "Deadly Honeymoon",
+            "Married to a Stranger"
+          ],
+          "annee": 2015
+        },
+        {
+          "wikidata": "Q19721362",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Mystère à la Tour Eiffel"
+          ],
+          "annee": 2016
+        },
+        {
+          "wikidata": "Q47088966",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Mystère place Vendôme",
+            "Mystery at the Place Vendôme",
+            "Mystère Place Vendôme"
+          ],
+          "annee": 2017
+        },
+        {
+          "wikidata": "Q55595446",
+          "type": "série",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Alexandra Ehle"
+          ],
+          "annee": null
+        },
+        {
+          "wikidata": "Q21028913",
+          "type": "série",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Capitaine Marleau"
+          ],
+          "annee": null
+        },
+        {
+          "wikidata": "Q21030187",
+          "type": "série",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Le Secret d'Élise",
+            "Elise's Secret",
+            "Le secret d'Elise"
+          ],
+          "annee": null
+        },
+        {
+          "wikidata": "Q118187499",
+          "type": "film",
+          "roles": [
+            "écriture (Wikipédia)"
+          ],
+          "titres": [
+            "Nightman"
+          ],
+          "annee": null
+        },
+        {
+          "wikidata": "Q48757354",
+          "type": "série",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Prof T.",
+            "Julien Tardieu",
+            "Professor T."
+          ],
+          "annee": null
+        },
+        {
+          "wikidata": "Q142392643",
+          "type": "série",
+          "roles": [
+            "création"
+          ],
+          "titres": [
+            "Singapura"
           ],
           "annee": null
         }
@@ -2507,6 +2654,189 @@
             "On ne meurt que 2 fois"
           ],
           "annee": 1985
+        }
+      ]
+    },
+    {
+      "nom": "Nora Ephron",
+      "wikidata": "Q214677",
+      "oeuvres": [
+        {
+          "wikidata": "Q973616",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Papa longues jambes",
+            "Daddy Long Legs"
+          ],
+          "annee": 1955
+        },
+        {
+          "wikidata": "Q1412037",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Le Mystère Silkwood",
+            "Silkwood",
+            "Le Mystere Silkwood",
+            "Mystère Silkwood"
+          ],
+          "annee": 1983
+        },
+        {
+          "wikidata": "Q625429",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "La Brûlure",
+            "Heartburn",
+            "Brûlure"
+          ],
+          "annee": 1986
+        },
+        {
+          "wikidata": "Q1129611",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Cookie"
+          ],
+          "annee": 1989
+        },
+        {
+          "wikidata": "Q471169",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Quand Harry rencontre Sally",
+            "When Harry Met Sally",
+            "Quand Harry rencontre Sally...",
+            "When Harry Met Sally..."
+          ],
+          "annee": 1989
+        },
+        {
+          "wikidata": "Q733607",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Un pourri au paradis",
+            "My Blue Heaven",
+            "pourri au paradis"
+          ],
+          "annee": 1990
+        },
+        {
+          "wikidata": "Q2559528",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Ma vie est une comédie",
+            "This Is My Life",
+            "Ma vie est une comedie"
+          ],
+          "annee": 1992
+        },
+        {
+          "wikidata": "Q107167",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Nuits blanches à Seattle",
+            "Sleepless in Seattle"
+          ],
+          "annee": 1993
+        },
+        {
+          "wikidata": "Q1824522",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Joyeux Noël",
+            "Mixed Nuts"
+          ],
+          "annee": 1994
+        },
+        {
+          "wikidata": "Q1752194",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Michael"
+          ],
+          "annee": 1996
+        },
+        {
+          "wikidata": "Q284229",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Vous avez un message",
+            "You've Got Mail",
+            "Vous avez un mess@ge"
+          ],
+          "annee": 1998
+        },
+        {
+          "wikidata": "Q759712",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Raccroche !",
+            "Hanging Up",
+            "Raccroche!",
+            "Appelle-Moi"
+          ],
+          "annee": 2000
+        },
+        {
+          "wikidata": "Q1356410",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Ma sorcière bien-aimée",
+            "Bewitched",
+            "Ma sorciere bien-aimee"
+          ],
+          "annee": 2005
+        },
+        {
+          "wikidata": "Q380848",
+          "type": "film",
+          "roles": [
+            "scénario"
+          ],
+          "titres": [
+            "Julie et Julia",
+            "Julie & Julia"
+          ],
+          "annee": 2009
         }
       ]
     }
