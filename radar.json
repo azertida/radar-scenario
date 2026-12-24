@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T16:51:59.998065+00:00",
+  "generated_at": "2026-12-24T12:42:17.669123+00:00",
   "window_start": "2026-12-25",
-  "window_end": "2026-12-29",
+  "window_end": "2026-12-31",
   "source": "Pickx (grille) + Wikidata (filmographies)",
   "watchlist_size": 6,
   "watchlist": [
@@ -12,7 +12,7 @@
     "Nora Ephron",
     "Carrie Fisher"
   ],
-  "count": 2,
+  "count": 3,
   "programmes": [
     {
       "start": "2026-12-25T20:05:00+00:00",
@@ -78,6 +78,40 @@
       ],
       "description": "An insurance salesman is seduced by a conniving woman into a scheme to murder her husband and make it look like an accident in order to collect his impressive life insurance policy. Robinson) looks into the case, and gradually begins to uncover the sinister truth.",
       "category": "Thriller"
+    },
+    {
+      "start": "2026-12-31T22:00:00+00:00",
+      "stop": "2026-12-31T23:30:00+00:00",
+      "channel": "BBC Two",
+      "title": "When Harry Met Sally",
+      "subtitle": "",
+      "year": 1989,
+      "matched_author": "Nora Ephron",
+      "authors": [
+        "Nora Ephron",
+        "Carrie Fisher"
+      ],
+      "roles": [
+        "scénario",
+        "écriture (Wikipédia)"
+      ],
+      "work_type": "film",
+      "work_year": 1989,
+      "wikidata": "Q471169",
+      "certainty": "sûr",
+      "directors": [
+        "Rob Reiner"
+      ],
+      "actors": [
+        "Billy Crystal",
+        "Meg Ryan",
+        "Carrie Fisher",
+        "Bruno Kirby",
+        "Steven Ford",
+        "Lisa Jane Persky"
+      ],
+      "description": "During their travel from Chicago to New York, Harry and Sally debate whether or not sex ruins a friendship between a man and a woman. Eleven years later, and they're still no closer to finding the answer. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?",
+      "category": "Comedy"
     }
   ]
 }
