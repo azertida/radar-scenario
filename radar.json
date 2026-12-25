@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T15:59:23.321826+00:00",
+  "generated_at": "2026-12-25T12:30:01.524707+00:00",
   "window_start": "2026-12-25",
-  "window_end": "2026-12-31",
+  "window_end": "2027-01-01",
   "source": "Pickx (grille) + Wikidata (filmographies)",
   "watchlist_size": 6,
   "watchlist": [
@@ -12,7 +12,7 @@
     "Nora Ephron",
     "Carrie Fisher"
   ],
-  "count": 3,
+  "count": 4,
   "programmes": [
     {
       "start": "2026-12-25T20:05:00+00:00",
@@ -112,6 +112,40 @@
       ],
       "description": "During their travel from Chicago to New York, Harry and Sally debate whether or not sex ruins a friendship between a man and a woman. Eleven years later, and they're still no closer to finding the answer. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?",
       "category": "Comedy"
+    },
+    {
+      "start": "2027-01-01T20:00:00+00:00",
+      "stop": "2027-01-01T21:50:00+00:00",
+      "channel": "Arte",
+      "title": "Boulevard du crépuscule",
+      "subtitle": "",
+      "year": 1950,
+      "matched_author": "Billy Wilder",
+      "authors": [
+        "Billy Wilder"
+      ],
+      "roles": [
+        "scénario"
+      ],
+      "work_type": "film",
+      "work_year": 1950,
+      "wikidata": "Q193570",
+      "certainty": "sûr",
+      "directors": [
+        "Billy Wilder",
+        "Billy Wilder einen sarkastisch-ironischen Blick hinter die schillernden Fassaden des Glamours",
+        "andererseits ist die"
+      ],
+      "actors": [
+        "William Holden",
+        "Gloria Swanson",
+        "Erich von Stroheim",
+        "Nancy Olson",
+        "Fred Clark",
+        "Lloyd Gough"
+      ],
+      "description": "Joe Gillis, un scénariste sans le sou, entre par hasard dans la luxueuse propriété de Norma Desmond, une ancienne gloire du cinéma muet. Celle-ci lui propose de travailler au scénario qui devrait marquer son grand retour à l'écran. Joe accepte et s'installe chez elle, fasciné autant qu'effrayé par son extravagance et sa folie. Lorsque le délire de Norma se transforme en paranoïa, Joe tente de prendre ses distances. Joe accepte, s'installe chez elle, à la fois fasciné et effrayé par ses extravagances et son délire, et devient bientôt son amant. Quand son délire se transforme en paranoïa et qu'elle débarque au milieu des studios Paramount pour convaincre Cecil B. DeMille de tourner à nouveau avec elle, Gillis commence à prendre ses distances...",
+      "category": "Drama"
     }
   ]
 }
