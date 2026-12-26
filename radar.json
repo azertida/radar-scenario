@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T16:02:55.790117+00:00",
-  "window_start": "2026-12-25",
+  "generated_at": "2026-12-26T11:50:55.188178+00:00",
+  "window_start": "2026-12-29",
   "window_end": "2027-01-01",
   "source": "Pickx (grille) + Wikidata (filmographies)",
   "watchlist_size": 6,
@@ -12,41 +12,8 @@
     "Nora Ephron",
     "Carrie Fisher"
   ],
-  "count": 4,
+  "count": 3,
   "programmes": [
-    {
-      "start": "2026-12-25T20:05:00+00:00",
-      "stop": "2026-12-25T21:45:00+00:00",
-      "channel": "France 5",
-      "title": "Chantons sous la pluie",
-      "subtitle": "",
-      "year": 1952,
-      "matched_author": "Carrie Fisher",
-      "authors": [
-        "Carrie Fisher"
-      ],
-      "roles": [
-        "écriture (Wikipédia)"
-      ],
-      "work_type": "film",
-      "work_year": 1952,
-      "wikidata": "Q309153",
-      "certainty": "sûr",
-      "directors": [
-        "Stanley Donen",
-        "Gene Kelly"
-      ],
-      "actors": [
-        "Gene Kelly",
-        "Donald O'Connor",
-        "Debbie Reynolds",
-        "Jean Hagen",
-        "Millard Mitchell",
-        "Rita Moreno"
-      ],
-      "description": "Don Lockwood et Lina Lamont sont le couple star du moment à Hollywood. Mais lorsque le parlant arrive, la voix de crécelle de Lina menace la carrière du duo...",
-      "category": "Musical"
-    },
     {
       "start": "2026-12-29T08:35:00+00:00",
       "stop": "2026-12-29T10:20:00+00:00",
@@ -110,7 +77,7 @@
         "Steven Ford",
         "Lisa Jane Persky"
       ],
-      "description": "During their travel from Chicago to New York, Harry and Sally debate whether or not sex ruins a friendship between a man and a woman. Eleven years later, and they're still no closer to finding the answer. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?",
+      "description": "Can a man and a woman be friends without sex getting in the way? Meg Ryan and Billy Crystal find out in Rob Reiner and Nora Ephron's classic romantic comedy. But when a night of weakness ends in a morning of panic, can the pair avoid succumbing to Harry's fears by remaining friends and admitting they just might be the perfect match for each other?",
       "category": "Comedy"
     },
     {
