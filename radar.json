@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T15:22:29.033845+00:00",
+  "generated_at": "2026-12-27T11:58:03.271738+00:00",
   "window_start": "2026-12-29",
-  "window_end": "2027-01-01",
+  "window_end": "2027-01-03",
   "source": "Pickx (grille) + Wikidata (filmographies)",
   "watchlist_size": 6,
   "watchlist": [
@@ -12,7 +12,7 @@
     "Nora Ephron",
     "Carrie Fisher"
   ],
-  "count": 3,
+  "count": 4,
   "programmes": [
     {
       "start": "2026-12-29T08:35:00+00:00",
@@ -113,6 +113,39 @@
       ],
       "description": "Joe Gillis, un scénariste sans le sou, entre par hasard dans la luxueuse propriété de Norma Desmond, une ancienne gloire du cinéma muet. Celle-ci lui propose de travailler au scénario qui devrait marquer son grand retour à l'écran. Joe accepte et s'installe chez elle, fasciné autant qu'effrayé par son extravagance et sa folie. Lorsque le délire de Norma se transforme en paranoïa, Joe tente de prendre ses distances. Joe accepte, s'installe chez elle, à la fois fasciné et effrayé par ses extravagances et son délire, et devient bientôt son amant. Quand son délire se transforme en paranoïa et qu'elle débarque au milieu des studios Paramount pour convaincre Cecil B. DeMille de tourner à nouveau avec elle, Gillis commence à prendre ses distances...",
       "category": "Drama"
+    },
+    {
+      "start": "2027-01-03T15:30:00+00:00",
+      "stop": "2027-01-03T17:15:00+00:00",
+      "channel": "France 5",
+      "title": "Chantons sous la pluie",
+      "subtitle": "",
+      "year": 1952,
+      "matched_author": "Carrie Fisher",
+      "authors": [
+        "Carrie Fisher"
+      ],
+      "roles": [
+        "écriture (Wikipédia)"
+      ],
+      "work_type": "film",
+      "work_year": 1952,
+      "wikidata": "Q309153",
+      "certainty": "sûr",
+      "directors": [
+        "Stanley Donen",
+        "Gene Kelly"
+      ],
+      "actors": [
+        "Gene Kelly",
+        "Donald O'Connor",
+        "Debbie Reynolds",
+        "Jean Hagen",
+        "Millard Mitchell",
+        "Rita Moreno"
+      ],
+      "description": "Don Lockwood et Lina Lamont sont le couple star du moment à Hollywood. Mais lorsque le parlant arrive, la voix de crécelle de Lina menace la carrière du duo...",
+      "category": "Musical"
     }
   ]
 }
