@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T16:51:26.388532+00:00",
-  "window_start": "2026-12-29",
+  "generated_at": "2026-12-30T13:01:34.034228+00:00",
+  "window_start": "2026-12-31",
   "window_end": "2027-01-03",
   "source": "Pickx (grille) + Wikidata (filmographies)",
   "watchlist_size": 6,
@@ -12,40 +12,8 @@
     "Nora Ephron",
     "Carrie Fisher"
   ],
-  "count": 4,
+  "count": 3,
   "programmes": [
-    {
-      "start": "2026-12-29T08:35:00+00:00",
-      "stop": "2026-12-29T10:20:00+00:00",
-      "channel": "BBC Two",
-      "title": "Double Indemnity",
-      "subtitle": "",
-      "year": 1944,
-      "matched_author": "Billy Wilder",
-      "authors": [
-        "Billy Wilder"
-      ],
-      "roles": [
-        "scénario"
-      ],
-      "work_type": "film",
-      "work_year": 1944,
-      "wikidata": "Q478209",
-      "certainty": "sûr",
-      "directors": [
-        "Billy Wilder"
-      ],
-      "actors": [
-        "Barbara Stanwyck",
-        "Fred MacMurray",
-        "Edward G. Robinson",
-        "Porter Hall",
-        "Jean Heather",
-        "Tom Powers"
-      ],
-      "description": "An insurance salesman is seduced by a conniving woman into a scheme to murder her husband and make it look like an accident in order to collect his impressive life insurance policy. Robinson) looks into the case, and gradually begins to uncover the sinister truth.",
-      "category": "Thriller"
-    },
     {
       "start": "2026-12-31T22:00:00+00:00",
       "stop": "2026-12-31T23:30:00+00:00",
