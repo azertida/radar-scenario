@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T16:58:39.825756+00:00",
-  "window_start": "2027-01-01",
+  "generated_at": "2027-01-02T12:30:56.681822+00:00",
+  "window_start": "2027-01-03",
   "window_end": "2027-01-03",
   "source": "Pickx (grille) + Wikidata (filmographies)",
   "watchlist_size": 6,
@@ -12,42 +12,8 @@
     "Nora Ephron",
     "Carrie Fisher"
   ],
-  "count": 2,
+  "count": 1,
   "programmes": [
-    {
-      "start": "2027-01-01T20:00:00+00:00",
-      "stop": "2027-01-01T21:50:00+00:00",
-      "channel": "Arte",
-      "title": "Boulevard du crépuscule",
-      "subtitle": "",
-      "year": 1950,
-      "matched_author": "Billy Wilder",
-      "authors": [
-        "Billy Wilder"
-      ],
-      "roles": [
-        "scénario"
-      ],
-      "work_type": "film",
-      "work_year": 1950,
-      "wikidata": "Q193570",
-      "certainty": "sûr",
-      "directors": [
-        "Billy Wilder",
-        "Billy Wilder einen sarkastisch-ironischen Blick hinter die schillernden Fassaden des Glamours",
-        "andererseits ist die"
-      ],
-      "actors": [
-        "William Holden",
-        "Gloria Swanson",
-        "Erich von Stroheim",
-        "Nancy Olson",
-        "Fred Clark",
-        "Lloyd Gough"
-      ],
-      "description": "Joe Gillis, un scénariste sans le sou, entre par hasard dans la luxueuse propriété de Norma Desmond, une ancienne gloire du cinéma muet. Celle-ci lui propose de travailler au scénario qui devrait marquer son grand retour à l'écran. Joe accepte et s'installe chez elle, fasciné autant qu'effrayé par son extravagance et sa folie. Lorsque le délire de Norma se transforme en paranoïa, Joe tente de prendre ses distances. Joe accepte, s'installe chez elle, à la fois fasciné et effrayé par ses extravagances et son délire, et devient bientôt son amant. Quand son délire se transforme en paranoïa et qu'elle débarque au milieu des studios Paramount pour convaincre Cecil B. DeMille de tourner à nouveau avec elle, Gillis commence à prendre ses distances...",
-      "category": "Drama"
-    },
     {
       "start": "2027-01-03T15:30:00+00:00",
       "stop": "2027-01-03T17:15:00+00:00",
